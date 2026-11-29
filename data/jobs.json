@@ -2703,9 +2703,7 @@
    "fit": 5.5,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -2851,30 +2849,32 @@
    "source": "We Work Remotely, company posting",
    "read": true,
    "rating": {
-    "fit": 6.0,
+    "fit": 8.0,
     "conf": "Medium",
     "parts": {
      "role": 1.8,
-     "level": 1.0,
+     "level": 2.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
+    "have": [
+     "content and social",
+     "web3"
+    ],
     "missing": []
    },
-   "fit": 4.0,
+   "fit": 6.0,
    "below": true,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
-     "posted in the last two weeks"
+     "posted in the last two weeks",
+     "detailed description"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    },
    "fitAdjust": -2.0,
    "adjustWhy": "The work is mostly Crypto Twitter replies, memes and copy, not partnerships, and it may be part time."
@@ -2958,19 +2958,22 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
+    "have": [
+     "business development",
+     "content and social",
+     "partnerships"
+    ],
     "missing": []
    },
    "fit": 5.5,
    "below": true,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
-     "posted in the last two weeks"
+     "posted in the last two weeks",
+     "detailed description"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    },
    "fitAdjust": -2.0,
    "adjustWhy": "A revenue target role in travel, a sector he has not worked in, and the posting gives little detail."
@@ -3060,15 +3063,24 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "seo",
+     "testing"
+    ],
+    "missing": [
+     "email marketing",
+     "impact"
+    ]
    },
    "check": {
-    "tier": "Check first",
-    "good": [],
-    "check": [
-     "text not read"
-    ]
+    "tier": "Looks live",
+    "good": [
+     "detailed description"
+    ],
+    "check": []
    },
    "fit": 5.5,
    "below": true
@@ -3656,35 +3668,30 @@
    "source": "Himalayas, confirmed on nextcloud.com/jobs",
    "read": true,
    "rating": {
-    "fit": 7.0,
+    "fit": 6.5,
     "conf": "Medium",
     "parts": {
      "role": 2.3,
      "level": 2.0,
      "place": 0.8,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "crm"
-    ],
-    "missing": [
-     "impact"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 7.0,
+   "fit": 6.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    }
   },
   {
@@ -3846,5 +3853,5 @@
    }
   }
  ],
- "rated": "28 Nov 2026 11:58 UTC"
+ "rated": "29 Nov 2026 05:04 UTC"
 }

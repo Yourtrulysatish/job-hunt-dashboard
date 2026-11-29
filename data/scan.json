@@ -1,7 +1,106 @@
 {
- "generated": "28 Nov 2026 11:58 UTC",
- "count": 6,
+ "generated": "29 Nov 2026 05:04 UTC",
+ "count": 11,
  "items": [
+  {
+   "id": "a23a5630fb2",
+   "title": "Product Marketing Manager - Banking & Payments",
+   "company": "Mercury",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 0.8,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "testing"
+    ],
+    "missing": [
+     "awin",
+     "go-to-market",
+     "gtm",
+     "impact",
+     "lifecycle"
+    ]
+   },
+   "posted": "2026-11-27",
+   "firstSeen": "2026-11-27",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-product-marketing-manager-banking-payments",
+   "source": "wwr",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a814f2b0aa6",
+   "title": "Founding Business and Partnership Development Lead",
+   "company": "ProudZone",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "content and social",
+     "partnerships"
+    ],
+    "missing": [
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-11-28",
+   "firstSeen": "2026-11-29",
+   "url": "https://himalayas.app/companies/proudzone/jobs/founding-business-and-partnership-development-lead?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
   {
    "id": "a3a51da1fa7",
    "title": "Digital Pathology Business Development Manager",
@@ -53,6 +152,58 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
+   "id": "a80898aa5c6",
+   "title": "Field Marketing Manager, Central",
+   "company": "Glean",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "testing"
+    ],
+    "missing": [
+     "api",
+     "enterprise",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-11-28",
+   "firstSeen": "2026-11-29",
+   "url": "https://weworkremotely.com/remote-jobs/glean-field-marketing-manager-central",
+   "source": "wwr",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "a90f42f8293",
    "title": "Global Marketing Program Manager 12 months FTC – BioPharma Solutions and Channel",
    "company": "Danaher",
@@ -100,59 +251,6 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "a6db6180f36",
-   "title": "Performance Marketing Lead",
-   "company": "Plasma",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 0.5,
-     "place": 1.4,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "paid media",
-     "testing",
-     "web3"
-    ],
-    "missing": [
-     "attribution",
-     "lifecycle",
-     "retention",
-     "tracking"
-    ]
-   },
-   "posted": "2026-11-27",
-   "firstSeen": "2026-11-28",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/performance-marketing-lead-london-133625",
-   "source": "arbeitnow",
-   "flags": [
-    "relocation/visa mentioned"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   },
   {
    "id": "aa8895e189e",
@@ -253,7 +351,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -300,7 +398,155 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a2b180e0772",
+   "title": "Channel Development Manager - Ohio Valley",
+   "company": "Rubrik Job Board",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.3,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "enterprise",
+     "impact"
+    ]
+   },
+   "posted": "2026-11-22",
+   "firstSeen": "2026-11-23",
+   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-channel-development-manager-ohio-valley",
+   "source": "wwr",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a48b1e04a4a",
+   "title": "Field & Partner Marketing Manager, Public Sector",
+   "company": "BeyondTrust",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm"
+    ],
+    "missing": [
+     "attribution",
+     "gtm",
+     "impact"
+    ]
+   },
+   "posted": "2026-11-20",
+   "firstSeen": "2026-11-21",
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-field-partner-marketing-manager-public-sector",
+   "source": "wwr",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a89822f46d8",
+   "title": "Direct Mail Marketing Manager, Credit Card (Contract)",
+   "company": "SoFi",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "crm",
+     "testing"
+    ],
+    "missing": [
+     "impact",
+     "lifecycle",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-11-20",
+   "firstSeen": "2026-11-20",
+   "url": "https://weworkremotely.com/remote-jobs/sofi-direct-mail-marketing-manager-credit-card-contract",
+   "source": "wwr",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   }
