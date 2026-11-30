@@ -1,6 +1,6 @@
 {
- "generated": "29 Nov 2026 05:04 UTC",
- "count": 6,
+ "generated": "30 Nov 2026 05:04 UTC",
+ "count": 8,
  "items": [
   {
    "id": "a274df30e9f",
@@ -56,6 +56,103 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
+  },
+  {
+   "id": "a4418eb7843",
+   "title": "Partnerships Manager",
+   "company": "Lab54 LTD",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "content and social",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "impact"
+    ]
+   },
+   "posted": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/lab54-ltd/partnerships-manager-london-102399",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 2+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a414d652af9",
+   "title": "Corporate Business Development Manager Ireland",
+   "company": "Roundtrip",
+   "country": "Ireland",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "account management"
+    ]
+   },
+   "posted": "2026-11-28",
+   "firstSeen": "2026-11-28",
+   "url": "https://himalayas.app/companies/roundtrip/jobs/corporate-business-development-manager-ireland?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a7c954f64c7",
@@ -170,56 +267,9 @@
    "mode": "Hybrid or office"
   },
   {
-   "id": "afc6be4e722",
-   "title": "Distributor Business Development Manager",
-   "company": "Genus PLC",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 1.0,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "impact"
-    ]
-   },
-   "posted": "2026-11-28",
-   "firstSeen": "2026-11-28",
-   "url": "https://himalayas.app/companies/genus-plc/jobs/distributor-business-development-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "afa016e28a9",
-   "title": "(Senior) Technical Partnerships Manager  - Corporate Travel (all genders)",
-   "company": "Distribusion Technologies",
+   "id": "adcb1dcc728",
+   "title": "Business Development Manager (m/f/d) for the renewable energy industry",
+   "company": "H.E.A.T. Energie-Software GmbH",
    "country": "Germany",
    "region": "e",
    "tier": "auto",
@@ -229,32 +279,77 @@
     "conf": "Medium",
     "parts": {
      "role": 3.0,
-     "level": 0.5,
-     "place": 1.3,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "content and social"
+    ],
+    "missing": [
+     "integration"
+    ]
+   },
+   "posted": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "url": "https://www.arbeitnow.com/jobs/companies/heat-energie-software-gmbh/business-development-manager-for-the-renewable-energy-industry-berlin-45043",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "a56d0151e4e",
+   "title": "Partnerships Executive",
+   "company": "Lab54 LTD",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.8,
      "pay": 0.5,
      "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
     "have": [
-     "b2b",
+     "analytics",
+     "content and social",
+     "crm",
      "partnerships"
     ],
     "missing": [
-     "api",
      "impact",
-     "integration",
-     "stakeholder"
+     "tracking"
     ]
    },
-   "posted": "2026-11-28",
-   "firstSeen": "2026-11-28",
-   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-technical-partnerships-manager-corporate-travel-all-genders-berlin-463235",
+   "posted": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/lab54-ltd/partnerships-executive-london-131304",
    "source": "arbeitnow",
-   "flags": [
-    "asks up to 5+ years",
-    "relocation/visa mentioned"
-   ],
+   "flags": [],
    "check": {
     "tier": "Looks live",
     "good": [
