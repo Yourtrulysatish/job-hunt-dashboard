@@ -1,6 +1,6 @@
 {
- "generated": "30 Nov 2026 05:04 UTC",
- "count": 8,
+ "generated": "01 Dec 2026 05:05 UTC",
+ "count": 11,
  "items": [
   {
    "id": "a274df30e9f",
@@ -53,7 +53,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -106,10 +106,10 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "a414d652af9",
-   "title": "Corporate Business Development Manager Ireland",
-   "company": "Roundtrip",
-   "country": "Ireland",
+   "id": "aac66d977a4",
+   "title": "Affiliate Marketing Manager",
+   "company": "Jobgether",
+   "country": "Switzerland",
    "region": "e",
    "tier": "auto",
    "fit": 7.5,
@@ -117,29 +117,38 @@
     "fit": 7.5,
     "conf": "Medium",
     "parts": {
-     "role": 2.5,
+     "role": 3.5,
      "level": 2.0,
-     "place": 0.8,
+     "place": 0.9,
      "pay": 0.5,
      "sector": 1.5,
-     "flags": -0.0
+     "flags": -1.0
     },
-    "notes": [],
+    "notes": [
+     "contract rather than employee"
+    ],
     "have": [
+     "affiliate",
      "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships"
+     "content and social",
+     "negotiation",
+     "partnerships",
+     "testing"
     ],
     "missing": [
-     "account management"
+     "cac",
+     "commission",
+     "impact",
+     "integration",
+     "ltv",
+     "stakeholder",
+     "tracking"
     ]
    },
-   "posted": "2026-11-28",
-   "firstSeen": "2026-11-28",
-   "url": "https://himalayas.app/companies/roundtrip/jobs/corporate-business-development-manager-ireland?utm_source=api",
-   "source": "himalayas",
+   "posted": "2026-12-01",
+   "firstSeen": "2026-12-01",
+   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/affiliate-marketing-manager-switzerland-2352",
+   "source": "arbeitnow",
    "flags": [
     "asks up to 3+ years"
    ],
@@ -152,11 +161,68 @@
     "check": []
    },
    "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "aafc883a9cb",
+   "title": "SME Sales Manager (Affiliate Marketing)",
+   "company": "awin",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "awin",
+     "impact",
+     "integration",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-11-30",
+   "firstSeen": "2026-12-01",
+   "url": "https://boards.greenhouse.io/awin/jobs/8219208003?gh_jid=8219208003",
+   "source": "greenhouse",
+   "flags": [
+    "asks up to 2+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
   },
   {
    "id": "a7c954f64c7",
-   "title": "SME Sales Manager (Affiliate Marketing)",
+   "title": "Sales Manager (Affiliate Marketing)",
    "company": "awin",
    "country": "United Kingdom",
    "region": "e",
@@ -267,10 +333,10 @@
    "mode": "Hybrid or office"
   },
   {
-   "id": "adcb1dcc728",
-   "title": "Business Development Manager (m/f/d) for the renewable energy industry",
-   "company": "H.E.A.T. Energie-Software GmbH",
-   "country": "Germany",
+   "id": "adde47ebd6b",
+   "title": "Business Development Manager",
+   "company": "AllCares",
+   "country": "Spain",
    "region": "e",
    "tier": "auto",
    "fit": 7.0,
@@ -279,29 +345,74 @@
     "conf": "Medium",
     "parts": {
      "role": 3.0,
-     "level": 2.0,
-     "place": 0.9,
+     "level": 1.0,
+     "place": 0.8,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
     "have": [
+     "affiliate",
      "b2b",
      "business development",
-     "content and social"
+     "crm",
+     "paid media",
+     "partnerships"
     ],
     "missing": [
-     "integration"
+     "api",
+     "lead generation",
+     "tracking"
     ]
    },
-   "posted": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "url": "https://www.arbeitnow.com/jobs/companies/heat-energie-software-gmbh/business-development-manager-for-the-renewable-energy-industry-berlin-45043",
+   "posted": "2026-12-01",
+   "firstSeen": "2026-12-01",
+   "url": "https://himalayas.app/companies/allcares/jobs/business-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "ad236605d5d",
+   "title": "NHS Partnerships Manager",
+   "company": "GP Triage",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [],
+    "missing": [
+     "commission",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-11-30",
+   "firstSeen": "2026-12-01",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/nhs-partnerships-manager-birmingham-307457",
    "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
+   "flags": [],
    "check": {
     "tier": "Looks live",
     "good": [
@@ -313,6 +424,56 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
+  },
+  {
+   "id": "a5bf59bb471",
+   "title": "Partnerships Manager (London)",
+   "company": "Allica Bank",
+   "country": "United Kingdom",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 1.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-11-30",
+   "firstSeen": "2026-12-01",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/remote-partnerships-manager-london-120462",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "a56d0151e4e",

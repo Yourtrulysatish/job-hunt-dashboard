@@ -1697,17 +1697,28 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "impact",
+     "ltv",
+     "retention"
+    ]
    },
    "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": 0.5,
@@ -2277,10 +2288,10 @@
    "source": "Himalayas",
    "read": true,
    "rating": {
-    "fit": 7.0,
+    "fit": 6.5,
     "conf": "Medium",
     "parts": {
-     "role": 2.5,
+     "role": 2.0,
      "level": 2.0,
      "place": 0.8,
      "pay": 0.5,
@@ -2290,30 +2301,17 @@
     "notes": [
      "needs existing right to work"
     ],
-    "have": [
-     "affiliate",
-     "analytics",
-     "content and social",
-     "testing",
-     "web3"
-    ],
-    "missing": [
-     "attribution",
-     "cac",
-     "lifecycle",
-     "sql",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 5.5,
+   "fit": 5.0,
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -1.5,
@@ -2899,7 +2897,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -3104,11 +3101,13 @@
     ]
    },
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
      "detailed description"
     ],
-    "check": []
+    "check": [
+     "older than three weeks"
+    ]
    },
    "fit": 5.5,
    "below": true
@@ -3332,30 +3331,41 @@
    "source": "Himalayas, also on decodo.com/careers",
    "read": true,
    "rating": {
-    "fit": 8.0,
+    "fit": 9.0,
     "conf": "High",
     "parts": {
      "role": 3.5,
      "level": 2.0,
      "place": 0.9,
      "pay": 1.0,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "b2b",
+     "content and social",
+     "negotiation",
+     "paid media",
+     "partnerships",
+     "seo"
+    ],
+    "missing": [
+     "api",
+     "commission",
+     "tracking"
+    ]
    },
-   "fit": 6.5,
+   "fit": 7.5,
    "below": false,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
-     "posted in the last two weeks"
+     "posted in the last two weeks",
+     "detailed description"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    },
    "fitAdjust": -1.5,
    "adjustWhy": "Strongest role match of the day, but the job is based in Poland with no sponsorship mentioned, so he would need a Polish work permit."
@@ -3881,5 +3891,5 @@
    }
   }
  ],
- "rated": "30 Nov 2026 05:04 UTC"
+ "rated": "01 Dec 2026 05:05 UTC"
 }
