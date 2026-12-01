@@ -1,5 +1,5 @@
 {
- "updated": "28 Nov 2026",
+ "updated": "1 Dec 2026",
  "jobs": [
   {
    "title": "Affiliate & Partnerships Manager",
@@ -1697,28 +1697,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "impact",
-     "ltv",
-     "retention"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": 0.5,
@@ -3285,30 +3274,42 @@
    "source": "Himalayas, listing open until 24 Jan 2027",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 8.5,
     "conf": "Medium",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "commission",
+     "lifecycle",
+     "tracking"
+    ]
    },
-   "fit": 7.5,
+   "fit": 8.5,
    "below": false,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
-     "posted in the last two weeks"
+     "posted in the last two weeks",
+     "detailed description"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    }
   },
   {
@@ -3331,41 +3332,30 @@
    "source": "Himalayas, also on decodo.com/careers",
    "read": true,
    "rating": {
-    "fit": 9.0,
+    "fit": 8.0,
     "conf": "High",
     "parts": {
      "role": 3.5,
      "level": 2.0,
      "place": 0.9,
      "pay": 1.0,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "content and social",
-     "negotiation",
-     "paid media",
-     "partnerships",
-     "seo"
-    ],
-    "missing": [
-     "api",
-     "commission",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 7.5,
+   "fit": 6.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    },
    "fitAdjust": -1.5,
    "adjustWhy": "Strongest role match of the day, but the job is based in Poland with no sponsorship mentioned, so he would need a Polish work permit."
@@ -3706,30 +3696,35 @@
    "source": "Himalayas, confirmed on nextcloud.com/jobs",
    "read": true,
    "rating": {
-    "fit": 6.5,
+    "fit": 7.0,
     "conf": "Medium",
     "parts": {
      "role": 2.3,
      "level": 2.0,
      "place": 0.8,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "analytics",
+     "content and social",
+     "crm"
+    ],
+    "missing": [
+     "impact"
+    ]
    },
-   "fit": 6.5,
+   "fit": 7.0,
    "below": false,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
-     "posted in the last two weeks"
+     "posted in the last two weeks",
+     "detailed description"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    }
   },
   {
@@ -3889,7 +3884,125 @@
     ],
     "check": []
    }
+  },
+  {
+   "id": "jobgether-affiliate-marketing-manager-healthcare",
+   "title": "Affiliate Marketing Manager",
+   "company": "Jobgether",
+   "country": "France",
+   "city": "Remote (listed for France and Switzerland)",
+   "region": "e",
+   "tier": "apply",
+   "mode": "Remote, part-time independent contractor",
+   "posted": "2026-12-01",
+   "exp": "At least 3 years running affiliate or performance partnership programs, plus hands-on work with a network such as Impact, CJ, Rakuten or ShareASale.",
+   "lang": "Professional English. No other language asked.",
+   "visa": "Independent contractor arrangement, so no sponsorship question. Must cover U.S. business hours.",
+   "visaState": "unstated",
+   "pay": "Hourly rate or monthly retainer, amount not stated",
+   "why": "Owns an affiliate program end to end for a digital healthcare company: recruiting publishers and creators, negotiating CPA and CPL deals, fraud checks and reporting, which is his core affiliate work. The catch is it is part-time contract work on U.S. hours, posted through the Jobgether intermediary, and health claim compliance is new ground for him.",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jobgether/affiliate-marketing-manager-france-254161",
+   "source": "Arbeitnow (Jobgether listing)",
+   "read": true,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -1.0
+    },
+    "notes": [
+     "contract rather than employee"
+    ],
+    "have": [
+     "affiliate",
+     "analytics",
+     "content and social",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "cac",
+     "commission",
+     "impact",
+     "integration",
+     "ltv",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "fit": 7.0,
+   "below": false,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": -0.5,
+   "adjustWhy": "Part-time contract on U.S. hours through an intermediary, so less solid than a full role even though the work is a direct match."
+  },
+  {
+   "id": "blockchain-institutional-sales-associate-crypto-ecosystem",
+   "title": "Institutional Sales Associate, Crypto Ecosystem",
+   "company": "Blockchain.com",
+   "country": "United Kingdom",
+   "city": "London",
+   "region": "n",
+   "tier": "stretch",
+   "mode": "Onsite, London office four days a week",
+   "posted": "2026-11-20",
+   "exp": "Ideally 1 to 3+ years in institutional sales, BD, ecosystem growth or partnerships in crypto.",
+   "lang": "English. No other language asked.",
+   "visa": "No sponsorship mentioned, he would need UK work rights.",
+   "visaState": "needed",
+   "pay": "Salary based on experience plus equity, amount not stated",
+   "why": "Wants a crypto-native person with ties to founders, foundations and communities and a visible voice on X, which fits his CryptoNewsZ community and partnerships years. The catch is it is a revenue hunter role selling trading, custody and staking products, four days in the London office, and he would need UK work rights.",
+   "url": "https://job-boards.greenhouse.io/blockchain/jobs/8405788",
+   "source": "Blockchain.com careers (Greenhouse)",
+   "read": true,
+   "rating": {
+    "fit": 6.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.3,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "content and social",
+     "partnerships",
+     "seo",
+     "web3"
+    ],
+    "missing": [
+     "api",
+     "lifecycle"
+    ]
+   },
+   "fit": 6.0,
+   "below": true,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   }
   }
  ],
- "rated": "01 Dec 2026 05:05 UTC"
+ "rated": "01 Dec 2026 13:37 UTC"
 }

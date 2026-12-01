@@ -1,169 +1,7 @@
 {
- "generated": "01 Dec 2026 05:05 UTC",
- "count": 11,
+ "generated": "01 Dec 2026 13:37 UTC",
+ "count": 6,
  "items": [
-  {
-   "id": "a274df30e9f",
-   "title": "Business Development Manager (Europe, Defense & Government Markets)",
-   "company": "Sky Spy",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 8.5,
-   "rating": {
-    "fit": 8.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 2.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "api",
-     "commission",
-     "integration",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-11-28",
-   "firstSeen": "2026-11-28",
-   "url": "https://himalayas.app/companies/sky-spy/jobs/business-development-manager-europe-defense-government-markets?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 4+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a4418eb7843",
-   "title": "Partnerships Manager",
-   "company": "Lab54 LTD",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 8.0,
-   "rating": {
-    "fit": 8.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "impact"
-    ]
-   },
-   "posted": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/lab54-ltd/partnerships-manager-london-102399",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 2+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "aac66d977a4",
-   "title": "Affiliate Marketing Manager",
-   "company": "Jobgether",
-   "country": "Switzerland",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -1.0
-    },
-    "notes": [
-     "contract rather than employee"
-    ],
-    "have": [
-     "affiliate",
-     "analytics",
-     "content and social",
-     "negotiation",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "cac",
-     "commission",
-     "impact",
-     "integration",
-     "ltv",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-01",
-   "firstSeen": "2026-12-01",
-   "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/affiliate-marketing-manager-switzerland-2352",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
   {
    "id": "aafc883a9cb",
    "title": "SME Sales Manager (Affiliate Marketing)",
@@ -383,10 +221,10 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "ad236605d5d",
-   "title": "NHS Partnerships Manager",
-   "company": "GP Triage",
-   "country": "United Kingdom",
+   "id": "afc6be4e722",
+   "title": "Distributor Business Development Manager",
+   "company": "Genus PLC",
+   "country": "Germany",
    "region": "e",
    "tier": "auto",
    "fit": 7.0,
@@ -394,122 +232,29 @@
     "fit": 7.0,
     "conf": "Medium",
     "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [],
-    "missing": [
-     "commission",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-11-30",
-   "firstSeen": "2026-12-01",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/nhs-partnerships-manager-birmingham-307457",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a5bf59bb471",
-   "title": "Partnerships Manager (London)",
-   "company": "Allica Bank",
-   "country": "United Kingdom",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 1.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-11-30",
-   "firstSeen": "2026-12-01",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/remote-partnerships-manager-london-120462",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a56d0151e4e",
-   "title": "Partnerships Executive",
-   "company": "Lab54 LTD",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
+     "role": 2.5,
      "level": 1.0,
      "place": 0.8,
-     "pay": 0.5,
+     "pay": 1.0,
      "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
     "have": [
      "analytics",
-     "content and social",
+     "business development",
      "crm",
+     "negotiation",
      "partnerships"
     ],
     "missing": [
-     "impact",
-     "tracking"
+     "impact"
     ]
    },
    "posted": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/lab54-ltd/partnerships-executive-london-131304",
-   "source": "arbeitnow",
+   "firstSeen": "2026-11-28",
+   "url": "https://himalayas.app/companies/genus-plc/jobs/distributor-business-development-manager?utm_source=api",
+   "source": "himalayas",
    "flags": [],
    "check": {
     "tier": "Looks live",
