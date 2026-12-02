@@ -1,5 +1,5 @@
 {
- "updated": "1 Dec 2026",
+ "updated": "2 Dec 2026",
  "jobs": [
   {
    "title": "Affiliate & Partnerships Manager",
@@ -3986,6 +3986,116 @@
     ],
     "check": []
    }
+  },
+  {
+   "id": "amboss-b2b2c-marketing-manager-global",
+   "title": "B2B2C Marketing Manager (Global)",
+   "company": "AMBOSS",
+   "country": "Germany",
+   "city": "Berlin",
+   "region": "e",
+   "tier": "stretch",
+   "mode": "Hybrid, Berlin office",
+   "posted": "2026-12-02",
+   "exp": "3 to 4+ years in B2B, B2B2C, SaaS or edtech marketing, hands-on with CRM and marketing automation.",
+   "lang": "English. Posting is in English and listed as an English speaking job, no German asked.",
+   "visa": "Not mentioned. He would need EU work rights for Germany.",
+   "visaState": "unstated",
+   "pay": "Not stated",
+   "why": "Owns onboarding, activation and re-engagement for students and doctors on institutional licences, with CRM flows, landing pages, campus ambassador programmes and webinars, so his community and partner work carries over. The catch is it is CRM and lifecycle heavy in medical edtech, a sector he has not worked in, and it is hybrid in Berlin.",
+   "url": "https://www.arbeitnow.com/jobs/companies/amboss/b2b2c-marketing-manager-global-berlin-343990",
+   "source": "Arbeitnow (English speaking jobs)",
+   "read": true,
+   "rating": {
+    "fit": 5.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm"
+    ],
+    "missing": [
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "fit": 5.5,
+   "below": true,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   }
+  },
+  {
+   "id": "jellyfish-paid-media-manager-paris",
+   "title": "Paid Media Manager",
+   "company": "Jellyfish",
+   "country": "France",
+   "city": "Paris",
+   "region": "e",
+   "tier": "stretch",
+   "mode": "Hybrid, Paris office, up to 60% remote",
+   "posted": "2026-12-02",
+   "exp": "2 to 6 years hands-on in Paid Search and Paid Social campaign management, ideally agency side. Says skills count more than years.",
+   "lang": "Professional English required. French is a strong asset for this Paris role.",
+   "visa": "Not mentioned. He would need EU work rights for France.",
+   "visaState": "unstated",
+   "pay": "Not stated, discretionary annual bonus",
+   "why": "Agency role running Google Ads, Meta, TikTok and LinkedIn campaigns for client accounts with budget pacing and performance reporting, which matches the paid media target and his performance marketing angle. The catch is it wants full hands-on autonomy on these platforms, which is not his core background, and French is a strong plus for Paris clients.",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jellyfish/paid-media-manager-paris-175522",
+   "source": "Arbeitnow (France)",
+   "read": true,
+   "rating": {
+    "fit": 4.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 0.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "content and social",
+     "paid media"
+    ],
+    "missing": [
+     "api",
+     "attribution",
+     "impact",
+     "lifecycle",
+     "stakeholder"
+    ]
+   },
+   "fit": 4.0,
+   "below": true,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": 1.0,
+   "adjustWhy": "The formula read the 2 to 6 year range as a 6+ year ask and gave level zero. He has 4 years, inside the range, and the posting says skills count more than years."
   }
  ],
  "rated": "02 Dec 2026 05:03 UTC"
