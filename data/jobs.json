@@ -1,5 +1,5 @@
 {
- "updated": "2 Dec 2026",
+ "updated": "4 Dec 2026",
  "jobs": [
   {
    "title": "Affiliate & Partnerships Manager",
@@ -2277,10 +2277,10 @@
    "source": "Himalayas",
    "read": true,
    "rating": {
-    "fit": 6.5,
+    "fit": 7.0,
     "conf": "Medium",
     "parts": {
-     "role": 2.0,
+     "role": 2.5,
      "level": 2.0,
      "place": 0.8,
      "pay": 0.5,
@@ -2290,17 +2290,30 @@
     "notes": [
      "needs existing right to work"
     ],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "content and social",
+     "testing",
+     "web3"
+    ],
+    "missing": [
+     "attribution",
+     "cac",
+     "lifecycle",
+     "sql",
+     "tracking"
+    ]
    },
-   "fit": 5.0,
+   "fit": 5.5,
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": -1.5,
@@ -3256,30 +3269,42 @@
    "source": "Himalayas, listing open until 24 Jan 2027",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 8.5,
     "conf": "Medium",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "commission",
+     "lifecycle",
+     "tracking"
+    ]
    },
-   "fit": 7.5,
+   "fit": 8.5,
    "below": false,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
-     "posted in the last two weeks"
+     "posted in the last two weeks",
+     "detailed description"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    }
   },
   {
@@ -3575,7 +3600,6 @@
      "partnerships"
     ],
     "missing": [
-     "api",
      "impact",
      "stakeholder"
     ]
@@ -4040,7 +4064,172 @@
    },
    "fitAdjust": 1.0,
    "adjustWhy": "The formula read the 2 to 6 year range as a 6+ year ask and gave level zero. He has 4 years, inside the range, and the posting says skills count more than years."
+  },
+  {
+   "id": "barn2-partnerships-outbound-growth-specialist-remote",
+   "title": "Partnerships & Outbound Growth Specialist",
+   "company": "Barn2",
+   "country": "Remote",
+   "city": "Anywhere",
+   "region": "r",
+   "tier": "apply",
+   "mode": "Remote worldwide, at least 3 hours overlap with UK hours, a few event trips a year",
+   "posted": "2026-12-04",
+   "exp": "At least 2 years in B2B partnerships, outbound marketing or marketing to a specific industry.",
+   "lang": "Excellent written English, native sounding if not first language.",
+   "visa": "Remote anywhere in the world, so no visa needed. Contract details depend on location.",
+   "visaState": "unstated",
+   "pay": "EUR 37,000 to 46,000 (or GBP 31,000 to 38,500 / USD 40,000 to 50,000) plus annual bonus",
+   "why": "Small UK software company wants someone to grow two products through partner deals, tracked referral links and coupon codes, newsletter ads and tailored outreach, and lists affiliate and referral agreements as a plus, which fits his affiliate and partnerships background. The catch is the products are WordPress and Shopify B2B tools for nonprofits, councils and wholesale, not his crypto niche, and applications close 20 Dec 2026 with sample outreach emails required.",
+   "url": "https://weworkremotely.com/remote-jobs/barn2-partnerships-outbound-growth-specialist",
+   "source": "We Work Remotely",
+   "read": true,
+   "rating": {
+    "fit": 9.5,
+    "conf": "High",
+    "parts": {
+     "role": 3.0,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 1.0,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "business development",
+     "content and social",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "impact",
+     "tracking"
+    ]
+   },
+   "fit": 8.0,
+   "below": false,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": -1.5,
+   "adjustWhy": "The formula scores sector and level at full marks, but the products are WordPress and Shopify B2B tools for nonprofits, councils and wholesale with no crypto or affiliate network overlap, and it wants native-sounding written English plus sample outreach emails."
+  },
+  {
+   "id": "awaze-novasol-affiliate-manager-virum",
+   "title": "Affiliate Manager",
+   "company": "NOVASOL part of Awaze",
+   "country": "Denmark",
+   "city": "Virum",
+   "region": "n",
+   "tier": "apply",
+   "mode": "Hybrid, Virum office near Copenhagen",
+   "posted": "2026-12-02",
+   "exp": "No year count given. Asks for experience leading and scaling global affiliate programmes with growth results, plus affiliate networks, tracking platforms, Google Analytics and CRM.",
+   "lang": "Fluent English required. German or Danish only a bonus.",
+   "visa": "Not mentioned. He would need Danish work rights.",
+   "visaState": "unstated",
+   "pay": "Not stated",
+   "why": "Europe's biggest holiday rental group is launching a global affiliate programme across NOVASOL, Cottages.com and Hoseasons and wants one owner to recruit affiliates and manage smaller travel agent partners, which is a direct match for his affiliate manager experience, and Awin experience is listed as a bonus. The catch is it is hybrid in Denmark with no visa wording, and it leans toward someone who has already scaled a global programme and can later lead a team.",
+   "url": "https://careers.awaze.com/jobs/8831047-affiliate-manager",
+   "source": "Awaze careers",
+   "read": true,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [],
+    "missing": []
+   },
+   "fit": 6.5,
+   "below": false,
+   "check": {
+    "tier": "Check first",
+    "good": [
+     "posted in the last two weeks"
+    ],
+    "check": [
+     "text not read"
+    ]
+   }
+  },
+  {
+   "id": "bizimply-partnerships-manager-uk",
+   "title": "Partnerships Manager",
+   "company": "Bizimply",
+   "country": "United Kingdom",
+   "city": "UK remote",
+   "region": "n",
+   "tier": "stretch",
+   "mode": "Remote within the UK, regular travel",
+   "posted": "2026-12-02",
+   "exp": "2 to 5 years in partnerships, channel, business development or partner marketing, ideally B2B SaaS.",
+   "lang": "English",
+   "visa": "Not mentioned. UK remote means he would need UK right to work.",
+   "visaState": "needed",
+   "pay": "Not stated",
+   "why": "Hands-on partner role recruiting referral, reseller and technology partners, running co-branded campaigns and tracking partner revenue in HubSpot, which fits his partnerships and affiliate work and sits inside the 2 to 5 year range. The catch is it is UK remote only with regular travel, so it needs UK work rights, and the domain is hospitality and retail workforce software.",
+   "url": "https://himalayas.app/companies/bizimply/jobs/partnerships-manager?utm_source=api",
+   "source": "Himalayas",
+   "read": true,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.5
+    },
+    "notes": [
+     "needs existing right to work"
+    ],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "content and social",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "impact",
+     "integration",
+     "lifecycle",
+     "tracking"
+    ]
+   },
+   "fit": 6.0,
+   "below": true,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": -1.0,
+   "adjustWhy": "The formula only takes half a point off for location, but UK remote with regular travel means he needs UK right to work, which he does not have today."
   }
  ],
- "rated": "04 Dec 2026 05:03 UTC"
+ "rated": "04 Dec 2026 12:57 UTC"
 }

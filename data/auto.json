@@ -1,61 +1,7 @@
 {
- "generated": "04 Dec 2026 05:03 UTC",
+ "generated": "04 Dec 2026 12:57 UTC",
  "count": 6,
  "items": [
-  {
-   "id": "a6bda3c7f0f",
-   "title": "Business Development Manager, New Retail Partnerships",
-   "company": "Instacart",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 8.5,
-   "rating": {
-    "fit": 8.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "business development",
-     "content and social",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "api",
-     "enterprise",
-     "go-to-market",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "url": "https://weworkremotely.com/remote-jobs/instacart-business-development-manager-new-retail-partnerships",
-   "source": "wwr",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
   {
    "id": "a05ffb4c8e0",
    "title": "Business Development Executive",
@@ -271,6 +217,53 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
+  },
+  {
+   "id": "afc6be4e722",
+   "title": "Distributor Business Development Manager",
+   "company": "Genus PLC",
+   "country": "Germany",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 1.0,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "impact"
+    ]
+   },
+   "posted": "2026-11-29",
+   "firstSeen": "2026-11-28",
+   "url": "https://himalayas.app/companies/genus-plc/jobs/distributor-business-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "afbb4c30b79",
