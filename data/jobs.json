@@ -1697,28 +1697,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "impact",
-     "ltv",
-     "retention"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": 0.5,
@@ -2453,6 +2442,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -2499,6 +2489,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    }
@@ -2543,6 +2534,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -2634,6 +2626,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -2680,6 +2673,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -2782,7 +2776,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -2842,7 +2835,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -2937,9 +2929,7 @@
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -2990,7 +2980,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -3267,42 +3256,30 @@
    "source": "Himalayas, listing open until 24 Jan 2027",
    "read": true,
    "rating": {
-    "fit": 8.5,
+    "fit": 7.5,
     "conf": "Medium",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "crm",
-     "negotiation",
-     "partnerships",
-     "web3"
-    ],
-    "missing": [
-     "commission",
-     "lifecycle",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 8.5,
+   "fit": 7.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    }
   },
   {
@@ -3325,41 +3302,30 @@
    "source": "Himalayas, also on decodo.com/careers",
    "read": true,
    "rating": {
-    "fit": 9.0,
+    "fit": 8.0,
     "conf": "High",
     "parts": {
      "role": 3.5,
      "level": 2.0,
      "place": 0.9,
      "pay": 1.0,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "content and social",
-     "negotiation",
-     "paid media",
-     "partnerships",
-     "seo"
-    ],
-    "missing": [
-     "api",
-     "commission",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 7.5,
+   "fit": 6.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    },
    "fitAdjust": -1.5,
    "adjustWhy": "Strongest role match of the day, but the job is based in Poland with no sponsorship mentioned, so he would need a Polish work permit."
@@ -4012,26 +3978,19 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "content and social",
-     "crm"
-    ],
-    "missing": [
-     "impact",
-     "stakeholder"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 5.5,
    "below": true,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    }
   },
   {
@@ -4065,32 +4024,23 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "paid media"
-    ],
-    "missing": [
-     "api",
-     "attribution",
-     "impact",
-     "lifecycle",
-     "stakeholder"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 5.0,
    "below": true,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    },
    "fitAdjust": 1.0,
    "adjustWhy": "The formula read the 2 to 6 year range as a 6+ year ask and gave level zero. He has 4 years, inside the range, and the posting says skills count more than years."
   }
  ],
- "rated": "03 Dec 2026 05:03 UTC"
+ "rated": "04 Dec 2026 05:03 UTC"
 }

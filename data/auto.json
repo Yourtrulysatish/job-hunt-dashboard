@@ -1,13 +1,13 @@
 {
- "generated": "03 Dec 2026 05:03 UTC",
- "count": 10,
+ "generated": "04 Dec 2026 05:03 UTC",
+ "count": 6,
  "items": [
   {
-   "id": "a5162be91d4",
-   "title": "Affiliate Account Manager",
-   "company": "FPM Global",
-   "country": "Cyprus",
-   "region": "e",
+   "id": "a6bda3c7f0f",
+   "title": "Business Development Manager, New Retail Partnerships",
+   "company": "Instacart",
+   "country": "Remote",
+   "region": "r",
    "tier": "auto",
    "fit": 8.5,
    "rating": {
@@ -15,55 +15,8 @@
     "conf": "Medium",
     "parts": {
      "role": 3.5,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": []
-   },
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-02",
-   "url": "https://himalayas.app/companies/fpm-global/jobs/affiliate-account-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 2+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a0790fa78c9",
-   "title": "Partnerships Manager",
-   "company": "Vio",
-   "country": "Netherlands",
-   "region": "r",
-   "tier": "auto",
-   "fit": 8.0,
-   "rating": {
-    "fit": 8.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 2.0,
-     "place": 1.0,
+     "level": 1.0,
+     "place": 2.0,
      "pay": 0.5,
      "sector": 1.5,
      "flags": -0.0
@@ -71,25 +24,25 @@
     "notes": [],
     "have": [
      "analytics",
-     "b2b",
+     "business development",
      "content and social",
      "negotiation",
      "partnerships"
     ],
     "missing": [
+     "account management",
      "api",
-     "attribution",
-     "impact",
-     "integration",
+     "enterprise",
+     "go-to-market",
      "stakeholder"
     ]
    },
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "url": "https://www.arbeitnow.nl/jobs/companies/vio/partnerships-manager-amsterdam-307455",
-   "source": "arbeitnow",
+   "posted": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-business-development-manager-new-retail-partnerships",
+   "source": "wwr",
    "flags": [
-    "asks up to 3+ years"
+    "asks up to 5+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -148,7 +101,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -318,157 +271,6 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
-  },
-  {
-   "id": "abee2a56bde",
-   "title": "Partner Manager, AI Governance",
-   "company": "Deeploy",
-   "country": "Netherlands",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "partnerships"
-    ],
-    "missing": [
-     "enterprise",
-     "gtm",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-03",
-   "firstSeen": "2026-12-03",
-   "url": "https://www.arbeitnow.nl/jobs/companies/deeploy/partner-manager-ai-governance-amsterdam-329910",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a2121121fff",
-   "title": "Partnerships Manager",
-   "company": "Spinomenal",
-   "country": "Malta",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "content and social",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "integration",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-02",
-   "url": "https://himalayas.app/companies/spinomenal/jobs/partnerships-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "adde47ebd6b",
-   "title": "Business Development Manager",
-   "company": "AllCares",
-   "country": "Spain",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "business development",
-     "crm",
-     "paid media",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "lead generation",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-01",
-   "firstSeen": "2026-12-01",
-   "url": "https://himalayas.app/companies/allcares/jobs/business-development-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "afbb4c30b79",
