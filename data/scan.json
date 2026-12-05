@@ -1,7 +1,105 @@
 {
- "generated": "04 Dec 2026 12:57 UTC",
+ "generated": "05 Dec 2026 05:04 UTC",
  "count": 7,
  "items": [
+  {
+   "id": "a04010a0298",
+   "title": "Paid Media Specialist",
+   "company": "Solvo Global",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "paid media",
+     "testing"
+    ],
+    "missing": [
+     "lead generation",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "url": "https://himalayas.app/companies/solvo-global/jobs/paid-media-specialist?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a1abfcf21be",
+   "title": "Business Development Manager (UK)",
+   "company": "Dandy",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "crm"
+    ],
+    "missing": [
+     "api",
+     "lead generation",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/dandy/business-development-manager-uk-london-384884",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
   {
    "id": "a24524dca9b",
    "title": "Events & Marketing Manager (f/m/d) ",
@@ -110,56 +208,7 @@
    "mode": "Remote"
   },
   {
-   "id": "a96f2e1a4de",
-   "title": "Senior Program & Partnerships Manager - Autonomous Vehicle",
-   "company": "freenow",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.5,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "partnerships"
-    ],
-    "missing": [
-     "impact",
-     "lifecycle",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-02",
-   "firstSeen": "2026-12-04",
-   "url": "https://www.arbeitnow.com/jobs/companies/freenow/senior-program-partnerships-manager-autonomous-vehicle-berlin-124590",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "aa208c9f1b5",
+   "id": "a4abdd19fe9",
    "title": "Channel Sales Manager - Nashville, TN Region",
    "company": "Rubrik Job Board",
    "country": "Remote",
@@ -188,8 +237,8 @@
     ]
    },
    "posted": "2026-11-30",
-   "firstSeen": "2026-12-01",
-   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-channel-sales-manager-nashville-tn-region",
+   "firstSeen": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-channel-sales-manager-nashville-tn-region?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
    "flags": [],
    "check": {
@@ -200,12 +249,12 @@
     ],
     "check": []
    },
-   "new": false,
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
   {
-   "id": "a80898aa5c6",
+   "id": "a1e27612aec",
    "title": "Field Marketing Manager, Central",
    "company": "Glean",
    "country": "Remote",
@@ -238,8 +287,8 @@
     ]
    },
    "posted": "2026-11-28",
-   "firstSeen": "2026-11-29",
-   "url": "https://weworkremotely.com/remote-jobs/glean-field-marketing-manager-central",
+   "firstSeen": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/glean-field-marketing-manager-central?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
    "flags": [
     "asks up to 4+ years"
@@ -252,61 +301,12 @@
     ],
     "check": []
    },
-   "new": false,
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
   {
-   "id": "a90f42f8293",
-   "title": "Global Marketing Program Manager 12 months FTC – BioPharma Solutions and Channel",
-   "company": "Danaher",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.3,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "crm"
-    ],
-    "missing": [
-     "api",
-     "impact",
-     "lead generation",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-11-28",
-   "firstSeen": "2026-11-28",
-   "url": "https://himalayas.app/companies/danaher/jobs/global-marketing-program-manager-12-months-ftc-biopharma-solutions-and-channel?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a48b1e04a4a",
+   "id": "a177e96af42",
    "title": "Field & Partner Marketing Manager, Public Sector",
    "company": "BeyondTrust",
    "country": "Remote",
@@ -338,8 +338,8 @@
     ]
    },
    "posted": "2026-11-20",
-   "firstSeen": "2026-11-21",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-field-partner-marketing-manager-public-sector",
+   "firstSeen": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-field-partner-marketing-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
    "flags": [
     "asks up to 5+ years"
@@ -352,7 +352,7 @@
     ],
     "check": []
    },
-   "new": false,
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   }
