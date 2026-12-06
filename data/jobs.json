@@ -1697,28 +1697,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "impact",
-     "ltv",
-     "retention"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": 0.5,
@@ -2731,6 +2720,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -3125,9 +3115,7 @@
    },
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -3364,22 +3352,19 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "content and social"
-    ],
-    "missing": [
-     "impact"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 5.5,
    "below": true,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    },
    "fitAdjust": -1.0,
    "adjustWhy": "Junior support role weighted toward Figma design and decks, with low consulting pay, so less of a fit than the formula says."
@@ -3720,19 +3705,22 @@
     "notes": [
      "contract rather than employee"
     ],
-    "have": [],
-    "missing": []
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "account management"
+    ]
    },
    "fit": 6.0,
    "below": true,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
      "posted in the last two weeks"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    },
    "fitAdjust": -1.0,
    "adjustWhy": "Asks for experience leading an account team, which he has not done, and it is a contractor role at modest pay."
@@ -4184,5 +4172,5 @@
    "adjustWhy": "The formula only takes half a point off for location, but UK remote with regular travel means he needs UK right to work, which he does not have today."
   }
  ],
- "rated": "05 Dec 2026 05:04 UTC"
+ "rated": "06 Dec 2026 05:06 UTC"
 }
