@@ -1,64 +1,7 @@
 {
- "generated": "08 Dec 2026 05:04 UTC",
- "count": 9,
+ "generated": "08 Dec 2026 13:14 UTC",
+ "count": 7,
  "items": [
-  {
-   "id": "a76fad4fbf8",
-   "title": "Sr. Merchant Partnerships & Affiliates",
-   "company": "Coverflex",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "attribution",
-     "commission",
-     "impact",
-     "integration",
-     "revenue share",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-08",
-   "firstSeen": "2026-12-08",
-   "url": "https://himalayas.app/companies/coverflex/jobs/sr-merchant-partnerships-affiliates?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
   {
    "id": "ab92a015b13",
    "title": "Senior Business Development Manager for B1",
@@ -108,7 +51,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -224,61 +167,6 @@
    "mode": "Hybrid or office"
   },
   {
-   "id": "a2b4346c546",
-   "title": "Sales Manager - Affiliate Marketing",
-   "company": "awin",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "awin",
-     "impact",
-     "integration",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-11-16",
-   "firstSeen": "2026-11-17",
-   "url": "https://boards.greenhouse.io/awin/jobs/8205437003?gh_jid=8205437003",
-   "source": "greenhouse",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
    "id": "a9ffbc53aa0",
    "title": "Channel Partner Manager EMEA (m/f/d)",
    "company": "AMDT",
@@ -314,56 +202,6 @@
    "flags": [
     "asks up to 5+ years"
    ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a6c1c691e29",
-   "title": "Partnerships Manager (North West)",
-   "company": "Allica Bank",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-07",
-   "firstSeen": "2026-12-08",
-   "url": "https://jobicy.com/jobs/167889-partnerships-manager-north-west",
-   "source": "jobicy",
-   "flags": [],
    "check": {
     "tier": "Looks live",
     "good": [
@@ -472,6 +310,57 @@
    },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "af4e140dea0",
+   "title": "Business Development Manager, Bank & Lending Partnerships",
+   "company": "Upstart",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "content and social",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "api",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-11-20",
+   "firstSeen": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/upstart-business-development-manager-bank-lending-partnerships?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "flags": [
+    "asks up to 6+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   }
  ]
 }

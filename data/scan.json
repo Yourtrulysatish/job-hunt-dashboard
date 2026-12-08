@@ -1,6 +1,6 @@
 {
- "generated": "08 Dec 2026 05:04 UTC",
- "count": 6,
+ "generated": "08 Dec 2026 13:14 UTC",
+ "count": 8,
  "items": [
   {
    "id": "a90885b55e5",
@@ -51,7 +51,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -92,58 +92,6 @@
    },
    "new": true,
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
-  },
-  {
-   "id": "a1dab342bf1",
-   "title": "Affiliate manager",
-   "company": "Kraken Leads",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 0.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "content and social",
-     "crm",
-     "negotiation",
-     "partnerships",
-     "seo"
-    ],
-    "missing": [
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-07",
-   "firstSeen": "2026-12-08",
-   "url": "https://himalayas.app/companies/kraken-leads/jobs/affiliate-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 6+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
   },
   {
    "id": "add3a9354a6",
@@ -288,6 +236,154 @@
     "tier": "Looks live",
     "good": [
      "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a4abdd19fe9",
+   "title": "Channel Sales Manager - Nashville, TN Region",
+   "company": "Rubrik Job Board",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.3,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "enterprise",
+     "impact"
+    ]
+   },
+   "posted": "2026-11-30",
+   "firstSeen": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-channel-sales-manager-nashville-tn-region?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a1e27612aec",
+   "title": "Field Marketing Manager, Central",
+   "company": "Glean",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "testing"
+    ],
+    "missing": [
+     "api",
+     "enterprise",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-11-28",
+   "firstSeen": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/glean-field-marketing-manager-central?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a177e96af42",
+   "title": "Field & Partner Marketing Manager, Public Sector",
+   "company": "BeyondTrust",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm"
+    ],
+    "missing": [
+     "attribution",
+     "gtm",
+     "impact"
+    ]
+   },
+   "posted": "2026-11-20",
+   "firstSeen": "2026-12-05",
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-field-partner-marketing-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
      "detailed description"
     ],
     "check": []

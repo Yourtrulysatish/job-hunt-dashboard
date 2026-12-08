@@ -1,5 +1,5 @@
 {
- "updated": "4 Dec 2026",
+ "updated": "8 Dec 2026",
  "jobs": [
   {
    "title": "Affiliate & Partnerships Manager",
@@ -2230,47 +2230,28 @@
    "source": "Himalayas",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 7.0,
     "conf": "High",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 1.0,
      "pay": 0.6,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "negotiation",
-     "paid media",
-     "partnerships",
-     "seo",
-     "testing"
-    ],
-    "missing": [
-     "attribution",
-     "awin",
-     "commission",
-     "impact",
-     "lifecycle",
-     "partnerstack",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 7.5,
+   "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    }
   },
@@ -4196,7 +4177,305 @@
    },
    "fitAdjust": -1.0,
    "adjustWhy": "The formula only takes half a point off for location, but UK remote with regular travel means he needs UK right to work, which he does not have today."
+  },
+  {
+   "id": "coverflex-merchant-partnerships-affiliates-remote-eu",
+   "title": "Sr. Merchant Partnerships & Affiliates",
+   "company": "Coverflex",
+   "country": "Remote (Europe)",
+   "city": "Remote, Europe incl. Croatia",
+   "region": "r",
+   "tier": "apply",
+   "mode": "Remote within Europe, permanent contract",
+   "posted": "2026-12-08",
+   "exp": "Senior IC, no year count: evidence of sourcing, negotiating and growing commission or revenue share partnerships.",
+   "lang": "English main. Portuguese or Italian a plus.",
+   "visa": "Not mentioned. Croatia is on the list of allowed countries.",
+   "visaState": "unstated",
+   "pay": "EUR 45K to 55K base plus 20% target variable, stock options",
+   "why": "Builds Coverflex's merchant funded revenue line through affiliate, revenue share and referral deals, then tracks and collects on them, which is very close to his affiliate and partnerships work, and Croatia is an allowed location. The catch is the senior title and a benefits fintech domain he has not worked in, plus some API and attribution depth is expected.",
+   "url": "https://himalayas.app/companies/coverflex/jobs/sr-merchant-partnerships-affiliates?utm_source=api",
+   "source": "Himalayas",
+   "read": true,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 1.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "attribution",
+     "commission",
+     "impact",
+     "integration",
+     "revenue share",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "fit": 7.5,
+   "below": false,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": 1.0,
+   "adjustWhy": "Croatia is explicitly allowed for this remote role and at target pay is EUR 54K to 66K, so the formula undervalues place and pay; the senior label is about evidence, not years."
+  },
+  {
+   "id": "kraken-leads-affiliate-manager-remote",
+   "title": "Affiliate manager",
+   "company": "Kraken Leads",
+   "country": "Remote",
+   "city": "Remote anywhere, optional Kyiv coworking",
+   "region": "r",
+   "tier": "apply",
+   "mode": "Fully remote, flexible start between 8 and 11",
+   "posted": "2026-12-07",
+   "exp": "At least 1 year as an affiliate manager, partner and advertiser acquisition, CPA, CPL and RevShare deal models, Keitaro or similar tracking.",
+   "lang": "English B2 or higher, other languages a plus.",
+   "visa": "Not mentioned. Remote from anywhere, company handles legal and accounting.",
+   "visaState": "unstated",
+   "pay": "Not stated, performance linked",
+   "why": "Hands-on affiliate manager role for an iGaming SEO company: outreach, deal negotiation, tracking links and postbacks, monthly reporting, which maps straight onto his affiliate work and the bar is only one year. The catch is the iGaming niche and Keitaro style tracking, and pay is not disclosed.",
+   "url": "https://himalayas.app/companies/kraken-leads/jobs/affiliate-manager?utm_source=api",
+   "source": "Himalayas",
+   "read": true,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 0.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "content and social",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "seo"
+    ],
+    "missing": [
+     "tracking"
+    ]
+   },
+   "fit": 7.5,
+   "below": false,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": 1.0,
+   "adjustWhy": "The formula read the company's 6 years in business as a years requirement; the posting asks for only 1 year as an affiliate manager, and the role is fully remote from anywhere."
+  },
+  {
+   "id": "decodo-affiliate-marketing-manager-poland",
+   "title": "Affiliate Marketing Manager",
+   "company": "Source",
+   "country": "Poland",
+   "city": "Warsaw, remote",
+   "region": "e",
+   "tier": "stretch",
+   "mode": "Full time, remote from Poland (a hybrid Vilnius version also exists)",
+   "posted": "2026-11-25",
+   "exp": "2+ years hands-on affiliate or partner marketing, recruiting and growing a partner portfolio, technical orientation.",
+   "lang": "Fluent English",
+   "visa": "Not mentioned. The remote seat is for people based in Poland, so a non EU national would need a Polish work permit.",
+   "visaState": "needed",
+   "pay": "PLN 11,900 to 15,800 gross per month",
+   "why": "Owns Decodo's established affiliate program end to end, from recruiting tech publishers and comparison sites to commissions, ROAS and fraud checks, a close match to his affiliate background and inside the 2 year bar. The catch is the remote seat is for people based in Poland, and they want a technical, developer audience angle.",
+   "url": "https://himalayas.app/companies/source-ai/jobs/affiliate-marketing-manager?utm_source=api",
+   "source": "Himalayas",
+   "read": true,
+   "rating": {
+    "fit": 9.0,
+    "conf": "High",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 1.0,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "b2b",
+     "content and social",
+     "negotiation",
+     "paid media",
+     "partnerships",
+     "seo"
+    ],
+    "missing": [
+     "api",
+     "commission",
+     "tracking"
+    ]
+   },
+   "fit": 7.0,
+   "below": false,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": -2.0,
+   "adjustWhy": "The remote seat is tied to Poland and the posting says nothing about permits, so as a non EU national he would need a Polish work permit; the role itself is a near perfect match."
+  },
+  {
+   "id": "granola-affiliate-influencer-marketer-london",
+   "title": "Affiliate and Influencer Marketer",
+   "company": "Granola",
+   "country": "United Kingdom",
+   "city": "London",
+   "region": "n",
+   "tier": "stretch",
+   "mode": "Office first in London",
+   "posted": "2026-12-06",
+   "exp": "3 years in influencer or affiliate marketing, brand or agency side, managing a large creator portfolio.",
+   "lang": "English",
+   "visa": "Not mentioned. Office first in London, so UK right to work is needed.",
+   "visaState": "needed",
+   "pay": "Not stated (salary, variable and equity)",
+   "why": "Runs Granola's creator, newsletter sponsorship and affiliate portfolio, negotiating deals and tracking performance, which fits his affiliate and community work at the 3 year level. The catch is it is office first in London with no sponsorship wording, and they want startup or B2B SaaS creator experience.",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/granola/affiliate-and-influencer-marketer-old-street-191453",
+   "source": "Arbeitnow",
+   "read": true,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.5
+    },
+    "notes": [
+     "needs existing right to work"
+    ],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "enterprise",
+     "impact",
+     "integration",
+     "tracking"
+    ]
+   },
+   "fit": 6.0,
+   "below": true,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "fitAdjust": -1.0,
+   "adjustWhy": "Office first in London means he needs UK right to work, which he does not have today, and the formula only takes half a point off for that."
+  },
+  {
+   "id": "trustly-partner-account-manager-london",
+   "title": "Partner & Account Manager",
+   "company": "trustly",
+   "country": "United Kingdom",
+   "city": "London",
+   "region": "n",
+   "tier": "stretch",
+   "mode": "Hybrid, London",
+   "posted": "2026-12-07",
+   "exp": "Around 2 years in account management, partnerships, sales or another client facing role, ideally payments, fintech or SaaS.",
+   "lang": "English, other European languages a plus",
+   "visa": "Not mentioned. London hybrid, so UK right to work is needed.",
+   "visaState": "needed",
+   "pay": "Not stated",
+   "why": "Early career partner role looking after Trustly's long tail of European payment partners and merchant accounts, with check ins, enablement and upsell, which suits his partnerships and BD experience and the 2 year bar. The catch is London hybrid with no visa wording and an account management slant in open banking payments.",
+   "url": "https://jobs.ashbyhq.com/trustly/441d1716-b9d9-4668-88be-8c7fe1c1b518",
+   "source": "Ashby",
+   "read": true,
+   "rating": {
+    "fit": 5.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.0,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.5
+    },
+    "notes": [
+     "needs existing right to work"
+    ],
+    "have": [
+     "analytics",
+     "b2b",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "impact"
+    ]
+   },
+   "fit": 5.5,
+   "below": true,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   }
   }
  ],
- "rated": "08 Dec 2026 05:04 UTC"
+ "rated": "08 Dec 2026 13:14 UTC"
 }
