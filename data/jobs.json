@@ -1864,30 +1864,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "attribution",
-     "impact",
-     "stakeholder",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -1.0,
@@ -2112,27 +2099,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "content and social",
-     "crm",
-     "testing"
-    ],
-    "missing": [
-     "account management",
-     "enterprise",
-     "impact",
-     "retention"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 5.5,
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -1.5,
@@ -2923,6 +2900,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -3287,30 +3265,42 @@
    "source": "Himalayas, listing open until 24 Jan 2027",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 8.5,
     "conf": "Medium",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "commission",
+     "lifecycle",
+     "tracking"
+    ]
    },
-   "fit": 7.5,
+   "fit": 8.5,
    "below": false,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [
-     "posted in the last two weeks"
+     "posted in the last two weeks",
+     "detailed description"
     ],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    }
   },
   {
@@ -3410,9 +3400,7 @@
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -3517,7 +3505,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -3791,37 +3778,30 @@
    "source": "Himalayas",
    "read": true,
    "rating": {
-    "fit": 8.5,
+    "fit": 7.5,
     "conf": "Medium",
     "parts": {
      "role": 2.5,
      "level": 2.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "account management"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 6.5,
-   "below": false,
+   "fit": 5.5,
+   "below": true,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
-     "posted in the last two weeks",
-     "detailed description"
+     "posted in the last two weeks"
     ],
-    "check": []
+    "check": [
+     "text not read"
+    ]
    },
    "fitAdjust": -2.0,
    "adjustWhy": "Requires 3+ years of B2B sales in the travel industry, which he lacks, and it is a quota driven field sales role with about 50% travel."
@@ -4218,5 +4198,5 @@
    "adjustWhy": "The formula only takes half a point off for location, but UK remote with regular travel means he needs UK right to work, which he does not have today."
   }
  ],
- "rated": "07 Dec 2026 05:04 UTC"
+ "rated": "08 Dec 2026 05:04 UTC"
 }
