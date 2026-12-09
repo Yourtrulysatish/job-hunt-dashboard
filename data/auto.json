@@ -1,5 +1,5 @@
 {
- "generated": "08 Dec 2026 13:14 UTC",
+ "generated": "09 Dec 2026 05:06 UTC",
  "count": 7,
  "items": [
   {
@@ -167,6 +167,109 @@
    "mode": "Hybrid or office"
   },
   {
+   "id": "aeee24b4985",
+   "title": "Strategic Partnerships Lead",
+   "company": "Mymoneymatters",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 0.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "account management",
+     "commission",
+     "integration",
+     "revenue share",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-09",
+   "url": "https://www.arbeitnow.com/jobs/companies/mymoneymatters/remote-strategic-partnerships-lead-280261",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a178ee1e196",
+   "title": "Partnerships Manager (London)",
+   "company": "Allica Bank",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-09",
+   "url": "https://jobicy.com/jobs/168038-partnerships-manager-london",
+   "source": "jobicy",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
    "id": "a9ffbc53aa0",
    "title": "Channel Partner Manager EMEA (m/f/d)",
    "company": "AMDT",
@@ -213,103 +316,6 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
-  },
-  {
-   "id": "ab7c4fe0b45",
-   "title": "Public Sector Partner Manager",
-   "company": "Referralsuseonly",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "content and social",
-     "partnerships"
-    ],
-    "missing": [
-     "go-to-market",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-06",
-   "firstSeen": "2026-12-07",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/public-sector-partner-manager-231408",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "adde47ebd6b",
-   "title": "Business Development Manager",
-   "company": "AllCares",
-   "country": "Spain",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "business development",
-     "crm",
-     "paid media",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "lead generation",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-01",
-   "firstSeen": "2026-12-01",
-   "url": "https://himalayas.app/companies/allcares/jobs/business-development-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "af4e140dea0",
