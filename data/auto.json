@@ -1,7 +1,113 @@
 {
- "generated": "09 Dec 2026 05:06 UTC",
- "count": 7,
+ "generated": "10 Dec 2026 05:03 UTC",
+ "count": 12,
  "items": [
+  {
+   "id": "a2f3499cb85",
+   "title": "Partnerships Manager",
+   "company": "Deblock",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.5,
+   "rating": {
+    "fit": 8.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "b2b",
+     "content and social",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "attribution",
+     "retention",
+     "sql"
+    ]
+   },
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
+   "source": "remoteok",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a7ac35b3a36",
+   "title": "Business Development Manager",
+   "company": "Team Up Services",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "enterprise",
+     "lead generation",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "url": "https://himalayas.app/companies/team-up-services/jobs/business-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
   {
    "id": "ab92a015b13",
    "title": "Senior Business Development Manager for B1",
@@ -167,6 +273,103 @@
    "mode": "Hybrid or office"
   },
   {
+   "id": "a2cd5269cd9",
+   "title": "Senior Partner Development Manager",
+   "company": "Fiserv",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 0.5,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "business development",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "go-to-market",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "url": "https://himalayas.app/companies/fiserv/jobs/senior-partner-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a909f2ccc87",
+   "title": "Public Sector Partner Manager",
+   "company": "Elastic",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "content and social",
+     "partnerships"
+    ],
+    "missing": [
+     "go-to-market",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/public-sector-partner-manager-48102",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "aeee24b4985",
    "title": "Strategic Partnerships Lead",
    "company": "Mymoneymatters",
@@ -313,9 +516,59 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
+  },
+  {
+   "id": "adde47ebd6b",
+   "title": "Business Development Manager",
+   "company": "AllCares",
+   "country": "Spain",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "b2b",
+     "business development",
+     "crm",
+     "paid media",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "lead generation",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-01",
+   "firstSeen": "2026-12-01",
+   "url": "https://himalayas.app/companies/allcares/jobs/business-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "af4e140dea0",

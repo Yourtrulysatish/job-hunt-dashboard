@@ -1,7 +1,52 @@
 {
- "generated": "09 Dec 2026 05:06 UTC",
- "count": 9,
+ "generated": "10 Dec 2026 05:03 UTC",
+ "count": 11,
  "items": [
+  {
+   "id": "ad8b641e2ec",
+   "title": "Apptopia - SDK Referral Partnership Opportunity",
+   "company": "AllCares",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 1.0,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "content and social",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-10",
+   "firstSeen": "2026-12-10",
+   "url": "https://himalayas.app/companies/allcares/jobs/apptopia-sdk-referral-partnership-opportunity?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
   {
    "id": "a90885b55e5",
    "title": "Alliances & Channels Sales Executive - Healthcare",
@@ -55,7 +100,7 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "aff357b458a",
+   "id": "a94d688620d",
    "title": "Paid Media Specialist",
    "company": "Noventra Group Europe",
    "country": "Remote",
@@ -88,9 +133,9 @@
     ]
    },
    "posted": "2026-12-08",
-   "firstSeen": "2026-12-09",
-   "url": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "wwr",
+   "firstSeen": "2026-12-10",
+   "url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
+   "source": "remoteok",
    "flags": [],
    "check": {
     "tier": "Looks live",
@@ -144,6 +189,98 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
+   "id": "a3f49a40349",
+   "title": "FIs & Vertical partner manager",
+   "company": "Elavon",
+   "country": "Norway",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-10",
+   "firstSeen": "2026-12-10",
+   "url": "https://himalayas.app/companies/elavon/jobs/fis-vertical-partner-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a4a45d50e03",
+   "title": "Partnerships Lead, AI and Platforms",
+   "company": "TensorPass",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "content and social",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api"
+    ]
+   },
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "url": "https://himalayas.app/companies/tensorpass/jobs/partnerships-lead-ai-and-platforms?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "a9913871338",
    "title": "Marketing Manager - Remote - Full Time",
    "company": "CVEDIA",
@@ -194,61 +331,6 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "a24524dca9b",
-   "title": "Events & Marketing Manager (f/m/d) ",
-   "company": "awin",
-   "country": "Spain",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "awin",
-     "impact",
-     "lead generation",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-04",
-   "firstSeen": "2026-12-04",
-   "url": "https://boards.greenhouse.io/awin/jobs/8213887003?gh_jid=8213887003",
-   "source": "greenhouse",
-   "flags": [
-    "asks up to 4+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   },
   {
    "id": "a2092f128ab",
