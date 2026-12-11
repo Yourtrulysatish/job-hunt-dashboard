@@ -1,7 +1,61 @@
 {
- "generated": "10 Dec 2026 05:03 UTC",
- "count": 12,
+ "generated": "11 Dec 2026 05:04 UTC",
+ "count": 11,
  "items": [
+  {
+   "id": "aea2565cf0f",
+   "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
+   "company": "Coconut",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 9.0,
+   "rating": {
+    "fit": 9.0,
+    "conf": "High",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.6,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "content and social",
+     "negotiation",
+     "paid media",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "lead generation",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-11",
+   "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
+   "source": "remoteok",
+   "flags": [
+    "asks up to 2+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
   {
    "id": "a2f3499cb85",
    "title": "Partnerships Manager",
@@ -50,7 +104,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -263,12 +317,61 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
    },
    "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "ae55591ecdb",
+   "title": "Business Development Manager - Payouts",
+   "company": "wise",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "b2b",
+     "business development",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "enterprise",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "url": "https://jobs.smartrecruiters.com/wise/744000166451419",
+   "source": "smartrecruiters",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
   },
@@ -321,156 +424,6 @@
    },
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a909f2ccc87",
-   "title": "Public Sector Partner Manager",
-   "company": "Elastic",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "content and social",
-     "partnerships"
-    ],
-    "missing": [
-     "go-to-market",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-09",
-   "firstSeen": "2026-12-10",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/public-sector-partner-manager-48102",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "aeee24b4985",
-   "title": "Strategic Partnerships Lead",
-   "company": "Mymoneymatters",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 0.5,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "negotiation",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "account management",
-     "commission",
-     "integration",
-     "revenue share",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-08",
-   "firstSeen": "2026-12-09",
-   "url": "https://www.arbeitnow.com/jobs/companies/mymoneymatters/remote-strategic-partnerships-lead-280261",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a178ee1e196",
-   "title": "Partnerships Manager (London)",
-   "company": "Allica Bank",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-08",
-   "firstSeen": "2026-12-09",
-   "url": "https://jobicy.com/jobs/168038-partnerships-manager-london",
-   "source": "jobicy",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   },
   {
    "id": "a9ffbc53aa0",

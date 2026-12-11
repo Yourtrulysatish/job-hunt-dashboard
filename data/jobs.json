@@ -2805,11 +2805,13 @@
    "fit": 7.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
      "detailed description"
     ],
-    "check": []
+    "check": [
+     "older than three weeks"
+    ]
    },
    "fitAdjust": -1.0,
    "adjustWhy": "Poker culture knowledge is a strong ask and it is iGaming, so a little less clean than the formula sees."
@@ -2864,11 +2866,13 @@
    "fit": 8.0,
    "below": false,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
      "detailed description"
     ],
-    "check": []
+    "check": [
+     "older than three weeks"
+    ]
    },
    "fitAdjust": -0.5,
    "adjustWhy": "It is an operations seat under a partnerships lead, with the larger deals handled above it."
@@ -2960,6 +2964,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -3006,6 +3011,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -4475,5 +4481,5 @@
    }
   }
  ],
- "rated": "10 Dec 2026 05:03 UTC"
+ "rated": "11 Dec 2026 05:04 UTC"
 }
