@@ -1,6 +1,6 @@
 {
- "generated": "11 Dec 2026 05:04 UTC",
- "count": 13,
+ "generated": "12 Dec 2026 05:04 UTC",
+ "count": 19,
  "items": [
   {
    "id": "ad8b641e2ec",
@@ -44,7 +44,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -150,6 +150,59 @@
    "mode": "Remote"
   },
   {
+   "id": "aa0e20512c9",
+   "title": "CRM Manager",
+   "company": "CoinPoker",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm",
+     "testing",
+     "web3"
+    ],
+    "missing": [
+     "api",
+     "integration",
+     "retention",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "url": "https://himalayas.app/companies/coinpoker/jobs/crm-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "a277ae76fed",
    "title": "Partner Manager, eCommerce & Payment",
    "company": "Stø AS",
@@ -187,6 +240,256 @@
    },
    "new": false,
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
+  },
+  {
+   "id": "a3e1bc52c7b",
+   "title": "Business Development Manager - Growth Sports",
+   "company": "Hawkeyeinnovations",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "content and social",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hawkeyeinnovations/business-development-manager-growth-sports-basingstoke-220916",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "afedb9bfec6",
+   "title": "Content & SEO Manager",
+   "company": "Ivcevidensia",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.3,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "content and social",
+     "seo",
+     "testing"
+    ],
+    "missing": [
+     "impact",
+     "looker"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ivcevidensia/remote-content-seo-manager-301431",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a88803a4c5f",
+   "title": "Business Development Manager (IT Outsourcing)",
+   "company": "5Blue Software",
+   "country": "Germany",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "url": "https://himalayas.app/companies/5blue-software/jobs/business-development-manager-it-outsourcing-3308025962?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a3582deba11",
+   "title": "Senior Specialist, Financial Partnerships",
+   "company": "Checkout.com",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.5,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "impact",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-specialist-financial-partnerships-london-466330",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "a75d9ffbd29",
+   "title": "Channel Sales Manager",
+   "company": "SPS Commerce",
+   "country": "Germany",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.3,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "business development",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "commission",
+     "go-to-market",
+     "impact",
+     "lead generation"
+    ]
+   },
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "url": "https://himalayas.app/companies/sps-commerce/jobs/channel-sales-manager-8417645934?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "adb50640685",
@@ -329,7 +632,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -374,7 +677,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },

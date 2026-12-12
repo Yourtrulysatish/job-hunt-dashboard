@@ -1697,28 +1697,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "impact",
-     "ltv",
-     "retention"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": 0.5,
@@ -1744,41 +1733,28 @@
    "url": "https://himalayas.app/companies/replenit/jobs/isv-partnerships-manager-founding-role-3114018180?utm_source=api",
    "read": true,
    "rating": {
-    "fit": 8.5,
+    "fit": 7.5,
     "conf": "High",
     "parts": {
      "role": 3.0,
      "level": 1.0,
      "place": 2.0,
      "pay": 1.0,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "enterprise",
-     "go-to-market",
-     "gtm",
-     "impact",
-     "integration"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 5.5,
+   "fit": 4.5,
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -3.0,
@@ -1864,30 +1840,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "attribution",
-     "impact",
-     "stakeholder",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -1.0,
@@ -2243,47 +2206,28 @@
    "source": "Himalayas",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 7.0,
     "conf": "High",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 1.0,
      "pay": 0.6,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "negotiation",
-     "paid media",
-     "partnerships",
-     "seo",
-     "testing"
-    ],
-    "missing": [
-     "attribution",
-     "awin",
-     "commission",
-     "impact",
-     "lifecycle",
-     "partnerstack",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 7.5,
+   "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    }
   },
@@ -2777,40 +2721,28 @@
    "source": "Himalayas, company posting",
    "read": true,
    "rating": {
-    "fit": 8.5,
+    "fit": 7.0,
     "conf": "Medium",
     "parts": {
-     "role": 3.5,
+     "role": 3.0,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "content and social",
-     "crm",
-     "negotiation",
-     "partnerships",
-     "web3"
-    ],
-    "missing": [
-     "api",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 7.5,
-   "below": false,
+   "fit": 6.0,
+   "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -1.0,
@@ -2836,10 +2768,10 @@
    "source": "Himalayas, company posting",
    "read": true,
    "rating": {
-    "fit": 8.5,
+    "fit": 8.0,
     "conf": "Medium",
     "parts": {
-     "role": 3.5,
+     "role": 3.0,
      "level": 2.0,
      "place": 2.0,
      "pay": 0.5,
@@ -2847,31 +2779,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "content and social",
-     "crm",
-     "partnerships",
-     "web3"
-    ],
-    "missing": [
-     "api",
-     "integration",
-     "revenue share"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 8.0,
+   "fit": 7.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -0.5,
@@ -3038,38 +2956,32 @@
    "source": "Himalayas, company posting",
    "read": true,
    "rating": {
-    "fit": 7.0,
+    "fit": 6.0,
     "conf": "Medium",
     "parts": {
      "role": 1.8,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "testing",
-     "web3"
-    ],
-    "missing": [
-     "impact"
-    ]
+    "have": [],
+    "missing": []
    },
    "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
+    "tier": "Check first",
+    "good": [],
+    "check": [
+     "older than three weeks",
+     "text not read"
+    ]
    },
    "fitAdjust": -0.5,
    "adjustWhy": "Web3 community work fits well, but the role is on call seven days a week, pays only in stablecoins and the company is little known.",
-   "fit": 6.5,
-   "below": false
+   "fit": 5.5,
+   "below": true
   },
   {
    "id": "otgs-content-marketing-lead",
@@ -3557,9 +3469,7 @@
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -3658,9 +3568,7 @@
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -3800,9 +3708,7 @@
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -3950,11 +3856,13 @@
    "fit": 6.0,
    "below": true,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
      "detailed description"
     ],
-    "check": []
+    "check": [
+     "older than three weeks"
+    ]
    }
   },
   {
@@ -4481,5 +4389,5 @@
    }
   }
  ],
- "rated": "11 Dec 2026 05:04 UTC"
+ "rated": "12 Dec 2026 05:04 UTC"
 }

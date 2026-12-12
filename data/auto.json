@@ -1,6 +1,6 @@
 {
- "generated": "11 Dec 2026 05:04 UTC",
- "count": 11,
+ "generated": "12 Dec 2026 05:04 UTC",
+ "count": 14,
  "items": [
   {
    "id": "aea2565cf0f",
@@ -43,6 +43,54 @@
    "source": "remoteok",
    "flags": [
     "asks up to 2+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "ab64c03227c",
+   "title": "UK/EU Partnerships Manager (Remote-UK/EU)",
+   "company": "OpenBorder",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.5,
+   "rating": {
+    "fit": 8.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "revenue share"
+    ]
+   },
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "url": "https://himalayas.app/companies/openborder/jobs/uk-eu-partnerships-manager-remote-uk-eu?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 4+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -158,7 +206,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -326,6 +374,153 @@
    "mode": "Hybrid or office"
   },
   {
+   "id": "a49168ca1a8",
+   "title": "Partner Manager, AI Governance",
+   "company": "Deeploy",
+   "country": "Netherlands",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "enterprise",
+     "gtm",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "url": "https://www.arbeitnow.nl/jobs/companies/deeploy/partner-manager-ai-governance-amsterdam-301822",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "aa946748eb3",
+   "title": "Partnerships Inbound Specialist",
+   "company": "SafetyWing",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "content and social",
+     "crm",
+     "partnerships"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "url": "https://himalayas.app/companies/safetywing/jobs/partnerships-inbound-specialist?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a6504b8cece",
+   "title": "Senior Partner Manager - Alliances (DACH)",
+   "company": "Datadog",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "content and social",
+     "partnerships",
+     "seo"
+    ],
+    "missing": [
+     "go-to-market",
+     "gtm",
+     "impact",
+     "integration"
+    ]
+   },
+   "posted": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-alliances-dach-129453",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 6+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "ae55591ecdb",
    "title": "Business Development Manager - Payouts",
    "company": "wise",
@@ -422,7 +617,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -522,57 +717,6 @@
    },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "af4e140dea0",
-   "title": "Business Development Manager, Bank & Lending Partnerships",
-   "company": "Upstart",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "content and social",
-     "negotiation",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "api",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-11-20",
-   "firstSeen": "2026-12-05",
-   "url": "https://weworkremotely.com/remote-jobs/upstart-business-development-manager-bank-lending-partnerships?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "wwr",
-   "flags": [
-    "asks up to 6+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
   }
  ]
 }
