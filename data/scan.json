@@ -1,6 +1,6 @@
 {
- "generated": "12 Dec 2026 05:04 UTC",
- "count": 19,
+ "generated": "13 Dec 2026 05:04 UTC",
+ "count": 21,
  "items": [
   {
    "id": "ad8b641e2ec",
@@ -98,6 +98,62 @@
    },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "aa126be2267",
+   "title": "EMEA Business Development",
+   "company": "Qblox",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "business development",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "awin",
+     "enterprise",
+     "go-to-market",
+     "impact",
+     "integration",
+     "lifecycle",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "url": "https://himalayas.app/companies/qblox/jobs/emea-business-development?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "a94d688620d",
@@ -240,6 +296,149 @@
    },
    "new": false,
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
+  },
+  {
+   "id": "a5513533191",
+   "title": "Social Media Manager (Europe)",
+   "company": "Elavate",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 1.0,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "content and social",
+     "testing"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-13",
+   "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "af31600ca46",
+   "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
+   "company": "Huzzle",
+   "country": "Netherlands",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 1.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "partnerships",
+     "seo"
+    ],
+    "missing": [
+     "api",
+     "lead generation"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-495494",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a48e1bb180f",
+   "title": "Channel Account Manager - UKI Resellers",
+   "company": "Monday.com",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.3,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "go-to-market",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/channel-account-manager-uki-resellers-london-161246",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a3e1bc52c7b",
@@ -537,57 +736,8 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "ad8eead135e",
-   "title": "Events & Field Marketing Manager",
-   "company": "Rematiq Gmbh",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "crm"
-    ],
-    "missing": [
-     "enterprise",
-     "impact",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-10",
-   "firstSeen": "2026-12-11",
-   "url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/events-field-marketing-manager-berlin-233475",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 4+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   },
   {
    "id": "a3f49a40349",
@@ -875,56 +1025,6 @@
     "tier": "Looks live",
     "good": [
      "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a177e96af42",
-   "title": "Field & Partner Marketing Manager, Public Sector",
-   "company": "BeyondTrust",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.5,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "content and social",
-     "crm"
-    ],
-    "missing": [
-     "attribution",
-     "gtm",
-     "impact"
-    ]
-   },
-   "posted": "2026-11-20",
-   "firstSeen": "2026-12-05",
-   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-field-partner-marketing-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "wwr",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
      "detailed description"
     ],
     "check": []

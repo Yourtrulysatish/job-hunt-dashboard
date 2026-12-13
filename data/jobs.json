@@ -3066,6 +3066,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -3614,9 +3615,7 @@
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -3841,27 +3840,17 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "business development",
-     "content and social",
-     "partnerships",
-     "seo",
-     "web3"
-    ],
-    "missing": [
-     "api",
-     "lifecycle"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 6.0,
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    }
   },
@@ -4389,5 +4378,5 @@
    }
   }
  ],
- "rated": "12 Dec 2026 05:04 UTC"
+ "rated": "13 Dec 2026 05:04 UTC"
 }

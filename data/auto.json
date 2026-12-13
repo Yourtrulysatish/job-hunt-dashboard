@@ -1,6 +1,6 @@
 {
- "generated": "12 Dec 2026 05:04 UTC",
- "count": 14,
+ "generated": "13 Dec 2026 05:04 UTC",
+ "count": 15,
  "items": [
   {
    "id": "aea2565cf0f",
@@ -374,6 +374,57 @@
    "mode": "Hybrid or office"
   },
   {
+   "id": "a029c3fc57f",
+   "title": "Partnerships Marketing Channel Manager",
+   "company": "Phorest Salon Software",
+   "country": "Ireland",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "content and social",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "attribution",
+     "impact",
+     "integration",
+     "lead generation",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-13",
+   "url": "https://himalayas.app/companies/phorest-salon-software/jobs/partnerships-marketing-channel-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "a49168ca1a8",
    "title": "Partner Manager, AI Governance",
    "company": "Deeploy",
@@ -469,7 +520,7 @@
    "mode": "Remote"
   },
   {
-   "id": "a6504b8cece",
+   "id": "abfc2d57130",
    "title": "Senior Partner Manager - Alliances (DACH)",
    "company": "Datadog",
    "country": "Remote",
@@ -491,8 +542,7 @@
     "have": [
      "business development",
      "content and social",
-     "partnerships",
-     "seo"
+     "partnerships"
     ],
     "missing": [
      "go-to-market",
@@ -501,10 +551,10 @@
      "integration"
     ]
    },
-   "posted": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-alliances-dach-129453",
-   "source": "arbeitnow",
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
+   "source": "remoteok",
    "flags": [
     "asks up to 6+ years"
    ],
@@ -566,7 +616,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
   },
