@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12 06:04 UTC",
+ "generated": "2026-12-13 06:04 UTC",
  "first_run": false,
  "goal": "Remote job anywhere in the world, English only, by Feb 2027, Europe first (set 4 Dec 2026). top_picks are Europe and worldwide remote first; world_picks are remote jobs tied to another region.",
  "counts": {
-  "postings_crawled": 28236,
+  "postings_crawled": 28264,
   "yc_boards": 484,
-  "matching_roles": 326,
+  "matching_roles": 327,
   "new_roles": 1,
   "already_applied_hidden": 4,
   "student_centre_english": 43,
-  "student_centre_new": 3,
+  "student_centre_new": 0,
   "eures_rows": 1
  },
  "crawl_health": {
@@ -18,7 +18,7 @@
   "stopped_since_last_run": [],
   "never_found": 91,
   "sponsor_registers": "kept",
-  "eures_sweep_age_days": 8
+  "eures_sweep_age_days": 9
  },
  "top_picks": [
   {
@@ -42,7 +42,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 41 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 42 days ago",
    "is_new": false
   },
   {
@@ -66,7 +66,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": true,
-   "why": "remote, open to the EU countries listed; pay stated about EUR 2971 a month; asks 2 years; posted 8 days ago; Croatia is named in the location; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to the EU countries listed; pay stated about EUR 2971 a month; asks 2 years; posted 9 days ago; Croatia is named in the location; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -90,7 +90,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 36 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 37 days ago",
    "is_new": false
   },
   {
@@ -114,7 +114,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 7 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 8 days ago",
    "is_new": false
   },
   {
@@ -138,7 +138,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay stated about EUR 6750 a month (a range like this often applies to US locations, check); years not stated; posted 3 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay stated about EUR 6750 a month (a range like this often applies to US locations, check); years not stated; posted 4 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -162,7 +162,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "office or hybrid role in the EU; pay stated about EUR 4500 a month; asks 5 years; posted 5 days ago",
+   "why": "office or hybrid role in the EU; pay stated about EUR 4500 a month; asks 5 years; posted 6 days ago",
    "is_new": false
   },
   {
@@ -186,7 +186,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 17 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 18 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -210,7 +210,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted 29 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted 30 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   }
  ],
@@ -236,7 +236,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Remote, AMER  Remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 5 days ago",
+   "why": "remote but tied to Remote, AMER  Remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 6 days ago",
    "is_new": false
   },
   {
@@ -260,7 +260,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Washington D.C.  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: TRM Labs UK Ltd; pay stated about EUR 14250 a month (a range like this often applies to US locations, check); years not stated; posted 4 days ago",
+   "why": "remote but tied to Washington D.C.  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: TRM Labs UK Ltd; pay stated about EUR 14250 a month (a range like this often applies to US locations, check); years not stated; posted 5 days ago",
    "is_new": false
   },
   {
@@ -284,7 +284,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to United States  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: Kraken Technologies Limited; pay stated about EUR 6255 a month (a range like this often applies to US locations, check); asks 2 years; posted 23 days ago",
+   "why": "remote but tied to United States  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: Kraken Technologies Limited; pay stated about EUR 6255 a month (a range like this often applies to US locations, check); asks 2 years; posted 24 days ago",
    "is_new": false
   },
   {
@@ -308,7 +308,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Indonesia (Remote); Philippines (Remote): ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 60 days ago",
+   "why": "remote but tied to Indonesia (Remote); Philippines (Remote): ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 61 days ago",
    "is_new": false
   },
   {
@@ -332,7 +332,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Remote - USA: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 7554 a month; asks 2 years; posted 18 days ago; you already prepared an application at this company, check whether it was sent",
+   "why": "remote but tied to Remote - USA: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 7554 a month; asks 2 years; posted 19 days ago; you already prepared an application at this company, check whether it was sent",
    "is_new": false
   },
   {
@@ -356,69 +356,62 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to London United Kingdom remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 47 days ago",
+   "why": "remote but tied to London United Kingdom remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 48 days ago",
    "is_new": false
   }
  ],
- "remote_jobs_new": [],
- "other_new": [],
- "new_roles": [
+ "remote_jobs_new": [
   {
    "tier": "B",
-   "title": "Implementation Analyst",
-   "company": "Fieldguide",
-   "place": "San Francisco, CA or Remote (USA) Salt Lake City, Utah Remote",
-   "visa": "remote, other region",
+   "title": "Growth Marketing Manager ",
+   "company": "Eight Sleep",
+   "place": "San Francisco, CA or New York, NY Remote Global ",
+   "visa": "remote",
    "pay_eur_month": null,
    "kind": "Job",
    "remote": true,
    "start": "n/a",
    "lang_note": "",
    "source": "ashby",
-   "years": 2,
-   "posted": "2026-12-11",
-   "fit": 13.0,
-   "url": "https://jobs.ashbyhq.com/fieldguide/90964e57-fed2-457b-9119-dd09f4249d35",
-   "yc": "Summer 2020",
+   "years": 3,
+   "posted": "2026-12-13",
+   "fit": 28.0,
+   "url": "https://jobs.ashbyhq.com/eightsleep/8f2d0aa2-ddb7-431e-b607-07b0e08b0f4b",
+   "yc": "Summer 2015",
    "sponsor_register": null,
    "verified": true,
-   "covers_croatia": null,
+   "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote but tied to San Francisco, CA or Remote (USA) Salt L: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 2 years; posted 1 days ago"
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted today"
   }
  ],
- "student_centre_new": [
+ "other_new": [],
+ "new_roles": [
   {
-   "id": 64881,
-   "title": "Document Controller \u2013 Student (m/\u017e)",
-   "company": "Vertiv Croatia d.o.o.",
-   "pay": "9,00 EUR",
-   "hours": "20-30h sati tjedno",
-   "closes": "2027-03-01",
-   "apply": "poslati CV na mail adresu katarina.keckes@vertiv.com s naslovom maila \u201eDocument Controller - Student\u201c",
-   "url": "https://www.sczg.unizg.hr/en/poslovi/document-controller-student-m-z"
-  },
-  {
-   "id": 64861,
-   "title": "Asistent/ica specijalista za regulatorne poslove (m/\u017e)",
-   "company": "POLLEO ADRIA dru\u0161tvo s ograni\u010denom odgovorno\u0161\u0107u za trgovinu i usluge",
-   "pay": "7,00 \u20ac/h",
-   "hours": "",
-   "closes": "2026-12-27",
-   "apply": "Svi zainteresirani kandidati mogu se prijaviti putem sljede\u0107eg linka: https://polleosport.talentlyft.com/jobs/asistentica-specijalista-za-re",
-   "url": "https://www.sczg.unizg.hr/en/poslovi/asistent-ica-specijalista-za-regulatorne-poslove-m-z"
-  },
-  {
-   "id": 64856,
-   "title": "Rad s klijentima i podr\u0161ka pri ugovaranju leasinga \u2013 studentski posao u Ugovornom odjelu (Contracting) (m/\u017e)",
-   "company": "Toyota Tsusho Leasing Croatia d.o.o. za leasing",
-   "pay": "7,00 \u20ac/h",
-   "hours": "od ponedjeljka do petka. Raspored se dogovara, a radni dan traje najvi\u0161e 8 sati.",
-   "closes": "2026-12-30",
-   "apply": "Po\u0161alji \u017eivotopis i kratko motivacijsko pismo. Mail adresa za prijavu : gordana.broz@toyota-fs.hr Veselimo se tvojoj prijavi!",
-   "url": "https://www.sczg.unizg.hr/en/poslovi/rad-s-klijentima-i-podrska-pri-ugovaranju-leasinga-studentski-posao-u-ugovornom-odjelu-contracting-m-z"
+   "tier": "B",
+   "title": "Growth Marketing Manager ",
+   "company": "Eight Sleep",
+   "place": "San Francisco, CA or New York, NY Remote Global ",
+   "visa": "remote",
+   "pay_eur_month": null,
+   "kind": "Job",
+   "remote": true,
+   "start": "n/a",
+   "lang_note": "",
+   "source": "ashby",
+   "years": 3,
+   "posted": "2026-12-13",
+   "fit": 28.0,
+   "url": "https://jobs.ashbyhq.com/eightsleep/8f2d0aa2-ddb7-431e-b607-07b0e08b0f4b",
+   "yc": "Summer 2015",
+   "sponsor_register": null,
+   "verified": true,
+   "covers_croatia": true,
+   "croatia_named": false,
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted today"
   }
  ],
+ "student_centre_new": [],
  "student_centre_closing_3_days": [
   {
    "id": 64760,
@@ -429,6 +422,26 @@
    "closes": "2026-12-15",
    "apply": "marija.zdrakic@dechra.com",
    "url": "https://www.sczg.unizg.hr/en/poslovi/administrativni-posao-u-farmaceutskoj-proizvodnji-2"
+  },
+  {
+   "id": 64534,
+   "title": "Predava\u010d/ica engleskog jezika u vrti\u0107ima",
+   "company": "Udruga Littera",
+   "pay": "10,00 eura neto po\u010detna satnica",
+   "hours": "studenata Fiksni termini grupa, ujutro ili popodne (Samobor.DV Grigor Vitez Perkov\u010deva uto",
+   "closes": "2026-12-16",
+   "apply": "info@littera.hr",
+   "url": "https://www.sczg.unizg.hr/en/poslovi/predavac-ica-engleskog-jezika-u-vrticima"
+  },
+  {
+   "id": 64368,
+   "title": "Administrativni poslovi za odjel audiovizualnih prava",
+   "company": "Emporion usluge d.o.o.",
+   "pay": "7,06 EUR",
+   "hours": "ponedjeljak \u2013 petak, 6-8 sati u periodu od 07:30 do 16h",
+   "closes": "2026-12-16",
+   "apply": "anja.kukolja@hds.hr",
+   "url": "https://www.sczg.unizg.hr/en/poslovi/administrativni-poslovi-za-odjel-audiovizualnih-prava"
   },
   {
    "id": 64319,
