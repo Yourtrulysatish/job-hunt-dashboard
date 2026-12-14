@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-13 06:04 UTC",
+ "generated": "2026-12-14 06:12 UTC",
  "first_run": false,
  "goal": "Remote job anywhere in the world, English only, by Feb 2027, Europe first (set 4 Dec 2026). top_picks are Europe and worldwide remote first; world_picks are remote jobs tied to another region.",
  "counts": {
-  "postings_crawled": 28264,
-  "yc_boards": 484,
+  "postings_crawled": 28071,
+  "yc_boards": 481,
   "matching_roles": 327,
   "new_roles": 1,
   "already_applied_hidden": 4,
-  "student_centre_english": 43,
+  "student_centre_english": 42,
   "student_centre_new": 0,
   "eures_rows": 1
  },
  "crawl_health": {
   "boards_tried": 387,
-  "boards_with_jobs": 296,
+  "boards_with_jobs": 298,
   "stopped_since_last_run": [],
-  "never_found": 91,
+  "never_found": 89,
   "sponsor_registers": "kept",
-  "eures_sweep_age_days": 9
+  "eures_sweep_age_days": 10
  },
  "top_picks": [
   {
@@ -42,7 +42,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 42 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 43 days ago",
    "is_new": false
   },
   {
@@ -66,7 +66,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": true,
-   "why": "remote, open to the EU countries listed; pay stated about EUR 2971 a month; asks 2 years; posted 9 days ago; Croatia is named in the location; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to the EU countries listed; pay stated about EUR 2971 a month; asks 2 years; posted 10 days ago; Croatia is named in the location; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -90,7 +90,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 37 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 38 days ago",
    "is_new": false
   },
   {
@@ -114,7 +114,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 8 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 9 days ago",
    "is_new": false
   },
   {
@@ -138,7 +138,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay stated about EUR 6750 a month (a range like this often applies to US locations, check); years not stated; posted 4 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay stated about EUR 6750 a month (a range like this often applies to US locations, check); years not stated; posted 5 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -162,7 +162,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "office or hybrid role in the EU; pay stated about EUR 4500 a month; asks 5 years; posted 6 days ago",
+   "why": "office or hybrid role in the EU; pay stated about EUR 4500 a month; asks 5 years; posted 7 days ago",
    "is_new": false
   },
   {
@@ -186,7 +186,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 18 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 19 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -210,7 +210,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted 30 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted 31 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   }
  ],
@@ -236,7 +236,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Remote, AMER  Remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 6 days ago",
+   "why": "remote but tied to Remote, AMER  Remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 7 days ago",
    "is_new": false
   },
   {
@@ -260,7 +260,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Washington D.C.  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: TRM Labs UK Ltd; pay stated about EUR 14250 a month (a range like this often applies to US locations, check); years not stated; posted 5 days ago",
+   "why": "remote but tied to Washington D.C.  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: TRM Labs UK Ltd; pay stated about EUR 14250 a month (a range like this often applies to US locations, check); years not stated; posted 6 days ago",
    "is_new": false
   },
   {
@@ -284,7 +284,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to United States  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: Kraken Technologies Limited; pay stated about EUR 6255 a month (a range like this often applies to US locations, check); asks 2 years; posted 24 days ago",
+   "why": "remote but tied to United States  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: Kraken Technologies Limited; pay stated about EUR 6255 a month (a range like this often applies to US locations, check); asks 2 years; posted 25 days ago",
    "is_new": false
   },
   {
@@ -308,7 +308,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Indonesia (Remote); Philippines (Remote): ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 61 days ago",
+   "why": "remote but tied to Indonesia (Remote); Philippines (Remote): ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 62 days ago",
    "is_new": false
   },
   {
@@ -332,7 +332,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Remote - USA: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 7554 a month; asks 2 years; posted 19 days ago; you already prepared an application at this company, check whether it was sent",
+   "why": "remote but tied to Remote - USA: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 7554 a month; asks 2 years; posted 20 days ago; you already prepared an application at this company, check whether it was sent",
    "is_new": false
   },
   {
@@ -356,59 +356,59 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to London United Kingdom remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 48 days ago",
+   "why": "remote but tied to London United Kingdom remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 49 days ago",
    "is_new": false
   }
  ],
- "remote_jobs_new": [
+ "remote_jobs_new": [],
+ "other_new": [
   {
    "tier": "B",
-   "title": "Growth Marketing Manager ",
-   "company": "Eight Sleep",
-   "place": "San Francisco, CA or New York, NY Remote Global ",
-   "visa": "remote",
+   "title": "GTM, AI-Native",
+   "company": "Parallel",
+   "place": "San Francisco or Palo Alto Austin, Texas New York, New York San Francisco Palo A",
+   "visa": "sponsors",
    "pay_eur_month": null,
    "kind": "Job",
-   "remote": true,
+   "remote": false,
    "start": "n/a",
    "lang_note": "",
    "source": "ashby",
    "years": 3,
-   "posted": "2026-12-13",
-   "fit": 28.0,
-   "url": "https://jobs.ashbyhq.com/eightsleep/8f2d0aa2-ddb7-431e-b607-07b0e08b0f4b",
-   "yc": "Summer 2015",
-   "sponsor_register": null,
+   "posted": "2026-11-24",
+   "fit": 9.5,
+   "url": "https://jobs.ashbyhq.com/parallel/37c130d6-921c-4523-ad05-2073277f354d",
+   "yc": "Winter 2024",
+   "sponsor_register": "NL recognised sponsor: Parallel B.V.",
    "verified": true,
-   "covers_croatia": true,
+   "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted today"
+   "why": "employer sponsors visas; NL recognised sponsor: Parallel B.V.; pay not stated; asks 3 years; posted 20 days ago"
   }
  ],
- "other_new": [],
  "new_roles": [
   {
    "tier": "B",
-   "title": "Growth Marketing Manager ",
-   "company": "Eight Sleep",
-   "place": "San Francisco, CA or New York, NY Remote Global ",
-   "visa": "remote",
+   "title": "GTM, AI-Native",
+   "company": "Parallel",
+   "place": "San Francisco or Palo Alto Austin, Texas New York, New York San Francisco Palo A",
+   "visa": "sponsors",
    "pay_eur_month": null,
    "kind": "Job",
-   "remote": true,
+   "remote": false,
    "start": "n/a",
    "lang_note": "",
    "source": "ashby",
    "years": 3,
-   "posted": "2026-12-13",
-   "fit": 28.0,
-   "url": "https://jobs.ashbyhq.com/eightsleep/8f2d0aa2-ddb7-431e-b607-07b0e08b0f4b",
-   "yc": "Summer 2015",
-   "sponsor_register": null,
+   "posted": "2026-11-24",
+   "fit": 9.5,
+   "url": "https://jobs.ashbyhq.com/parallel/37c130d6-921c-4523-ad05-2073277f354d",
+   "yc": "Winter 2024",
+   "sponsor_register": "NL recognised sponsor: Parallel B.V.",
    "verified": true,
-   "covers_croatia": true,
+   "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted today"
+   "why": "employer sponsors visas; NL recognised sponsor: Parallel B.V.; pay not stated; asks 3 years; posted 20 days ago"
   }
  ],
  "student_centre_new": [],
@@ -452,16 +452,6 @@
    "closes": "2026-12-15",
    "apply": "molimo da prijavu sa \u017eivotopisom po\u0161aljete na email: maja.mucnjakharamincic@nexigroup.com",
    "url": "https://www.sczg.unizg.hr/en/poslovi/studentski-referent-u-chargeback-timu-m-z"
-  },
-  {
-   "id": 64304,
-   "title": "Studenta za podr\u0161ku u odjelu Globalni analiti\u010dki servisi \u2013 laboratorij Zagreb (m/\u017e)",
-   "company": "Pliva Hrvatska d.o.o.",
-   "pay": "6,80 EUR/h",
-   "hours": "",
-   "closes": "2026-12-13",
-   "apply": "putem poveznice https://cloud.teva-europe.com/student_job uz naziv posla \u201eGASL\u201c",
-   "url": "https://www.sczg.unizg.hr/en/poslovi/studenta-za-podrsku-u-odjelu-globalni-analiticki-servisi-laboratorij-zagreb-m-z"
   },
   {
    "id": 64251,
