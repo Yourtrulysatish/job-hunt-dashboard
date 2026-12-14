@@ -1,6 +1,6 @@
 {
- "generated": "13 Dec 2026 05:04 UTC",
- "count": 15,
+ "generated": "14 Dec 2026 05:04 UTC",
+ "count": 16,
  "items": [
   {
    "id": "aea2565cf0f",
@@ -100,7 +100,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -155,6 +155,56 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
+  },
+  {
+   "id": "a9bacbb717c",
+   "title": "Banking & Payments Partnerships Manager",
+   "company": "Evotym",
+   "country": "Latvia",
+   "region": "e",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "impact"
+    ]
+   },
+   "posted": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "url": "https://himalayas.app/companies/evotym/jobs/banking-payments-partnerships-manager-8609936203?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a7ac35b3a36",
@@ -374,6 +424,109 @@
    "mode": "Hybrid or office"
   },
   {
+   "id": "a8eb029f7f5",
+   "title": "Senior Business Development Manager (Banking Partnerships)",
+   "company": "Evotym",
+   "country": "Poland",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.5,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "negotiation",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "enterprise",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "url": "https://himalayas.app/companies/evotym/jobs/senior-business-development-manager-banking-partnerships?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a8bfb48a094",
+   "title": "Cloud & Strategic Partnerships Manager (EMEA, Remote)",
+   "company": "Victoria Metrics Inc",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "enterprise",
+     "go-to-market",
+     "impact"
+    ]
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "url": "https://himalayas.app/companies/victoria-metrics-inc/jobs/cloud-strategic-partnerships-manager-emea-remote?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "a029c3fc57f",
    "title": "Partnerships Marketing Channel Manager",
    "company": "Phorest Salon Software",
@@ -470,7 +623,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
   },
@@ -515,7 +668,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -566,7 +719,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -608,104 +761,6 @@
    "url": "https://jobs.smartrecruiters.com/wise/744000166451419",
    "source": "smartrecruiters",
    "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a2cd5269cd9",
-   "title": "Senior Partner Development Manager",
-   "company": "Fiserv",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 0.5,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "go-to-market",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-09",
-   "firstSeen": "2026-12-10",
-   "url": "https://himalayas.app/companies/fiserv/jobs/senior-partner-development-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a9ffbc53aa0",
-   "title": "Channel Partner Manager EMEA (m/f/d)",
-   "company": "AMDT",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "content and social",
-     "crm",
-     "negotiation"
-    ],
-    "missing": [
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-07",
-   "firstSeen": "2026-12-08",
-   "url": "https://himalayas.app/companies/amdt/jobs/channel-partner-manager-emea-m-f-d?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 5+ years"
-   ],
    "check": {
     "tier": "Looks live",
     "good": [

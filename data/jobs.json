@@ -3187,41 +3187,28 @@
    "source": "Himalayas, listing open until 24 Jan 2027",
    "read": true,
    "rating": {
-    "fit": 8.5,
+    "fit": 7.5,
     "conf": "Medium",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "crm",
-     "negotiation",
-     "partnerships",
-     "web3"
-    ],
-    "missing": [
-     "commission",
-     "lifecycle",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 8.5,
+   "fit": 7.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
+    "tier": "Check first",
+    "good": [],
+    "check": [
+     "text not read"
+    ]
    }
   },
   {
@@ -3368,6 +3355,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -4378,5 +4366,5 @@
    }
   }
  ],
- "rated": "13 Dec 2026 05:04 UTC"
+ "rated": "14 Dec 2026 05:04 UTC"
 }

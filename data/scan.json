@@ -1,52 +1,7 @@
 {
- "generated": "13 Dec 2026 05:04 UTC",
+ "generated": "14 Dec 2026 05:04 UTC",
  "count": 21,
  "items": [
-  {
-   "id": "ad8b641e2ec",
-   "title": "Apptopia - SDK Referral Partnership Opportunity",
-   "company": "AllCares",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 8.0,
-   "rating": {
-    "fit": 8.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 1.0,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "content and social",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": []
-   },
-   "posted": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "url": "https://himalayas.app/companies/allcares/jobs/apptopia-sdk-referral-partnership-opportunity?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
   {
    "id": "a90885b55e5",
    "title": "Alliances & Channels Sales Executive - Healthcare",
@@ -254,7 +209,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -298,7 +253,7 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
-   "id": "a5513533191",
+   "id": "a5b8964bbf7",
    "title": "Social Media Manager (Europe)",
    "company": "Elavate",
    "country": "Remote",
@@ -324,10 +279,10 @@
     ],
     "missing": []
    },
-   "posted": "2026-12-13",
-   "firstSeen": "2026-12-13",
-   "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "wwr",
+   "posted": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "url": "https://himalayas.app/companies/elavate/jobs/social-media-manager-europe?utm_source=api",
+   "source": "himalayas",
    "flags": [],
    "check": {
     "tier": "Looks live",
@@ -340,6 +295,158 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
+  },
+  {
+   "id": "aa65e327305",
+   "title": "Business Development Manager - Parking Solutions",
+   "company": "Modaxo",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "content and social",
+     "crm",
+     "negotiation"
+    ],
+    "missing": [
+     "api",
+     "commission",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "url": "https://himalayas.app/companies/modaxo/jobs/business-development-manager-parking-solutions?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a203acc693f",
+   "title": "Performance Marketing Manager",
+   "company": "Jobble",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "paid media"
+    ],
+    "missing": [
+     "account management",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "url": "https://himalayas.app/companies/jobble/jobs/performance-marketing-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a462ac9f581",
+   "title": "Business Development Enablement Manager",
+   "company": "Checkout.com",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "enterprise",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/business-development-enablement-manager-london-127271",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
   },
   {
    "id": "af31600ca46",
@@ -488,57 +595,9 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
-  },
-  {
-   "id": "afedb9bfec6",
-   "title": "Content & SEO Manager",
-   "company": "Ivcevidensia",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.3,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "seo",
-     "testing"
-    ],
-    "missing": [
-     "impact",
-     "looker"
-    ]
-   },
-   "posted": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ivcevidensia/remote-content-seo-manager-301431",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
   },
   {
    "id": "a88803a4c5f",
@@ -584,59 +643,8 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a3582deba11",
-   "title": "Senior Specialist, Financial Partnerships",
-   "company": "Checkout.com",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.5,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "impact",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/senior-specialist-financial-partnerships-london-466330",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   },
   {
    "id": "a75d9ffbd29",
@@ -687,7 +695,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -1024,7 +1032,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
