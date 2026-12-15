@@ -1,24 +1,26 @@
 {
- "generated": "2026-12-14 06:12 UTC",
+ "generated": "2026-12-15 06:04 UTC",
  "first_run": false,
  "goal": "Remote job anywhere in the world, English only, by Feb 2027, Europe first (set 4 Dec 2026). top_picks are Europe and worldwide remote first; world_picks are remote jobs tied to another region.",
  "counts": {
-  "postings_crawled": 28071,
+  "postings_crawled": 27839,
   "yc_boards": 481,
-  "matching_roles": 327,
+  "matching_roles": 326,
   "new_roles": 1,
   "already_applied_hidden": 4,
   "student_centre_english": 42,
-  "student_centre_new": 0,
-  "eures_rows": 1
+  "student_centre_new": 1,
+  "eures_rows": 0
  },
  "crawl_health": {
   "boards_tried": 387,
-  "boards_with_jobs": 298,
-  "stopped_since_last_run": [],
+  "boards_with_jobs": 297,
+  "stopped_since_last_run": [
+   "gitbook"
+  ],
   "never_found": 89,
   "sponsor_registers": "kept",
-  "eures_sweep_age_days": 10
+  "eures_sweep_age_days": 11
  },
  "top_picks": [
   {
@@ -42,7 +44,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 43 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 44 days ago",
    "is_new": false
   },
   {
@@ -66,7 +68,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": true,
-   "why": "remote, open to the EU countries listed; pay stated about EUR 2971 a month; asks 2 years; posted 10 days ago; Croatia is named in the location; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to the EU countries listed; pay stated about EUR 2971 a month; asks 2 years; posted 11 days ago; Croatia is named in the location; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -90,7 +92,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 38 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 39 days ago",
    "is_new": false
   },
   {
@@ -114,7 +116,7 @@
    "verified": true,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 9 days ago",
+   "why": "remote, open to Europe or worldwide; pay not stated; years not stated; posted 10 days ago",
    "is_new": false
   },
   {
@@ -138,7 +140,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay stated about EUR 6750 a month (a range like this often applies to US locations, check); years not stated; posted 5 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay stated about EUR 6750 a month (a range like this often applies to US locations, check); years not stated; posted 6 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -162,7 +164,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "office or hybrid role in the EU; pay stated about EUR 4500 a month; asks 5 years; posted 7 days ago",
+   "why": "office or hybrid role in the EU; pay stated about EUR 4500 a month; asks 5 years; posted 8 days ago",
    "is_new": false
   },
   {
@@ -186,7 +188,7 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 19 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 2 years; posted 20 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   },
   {
@@ -210,11 +212,35 @@
    "verified": false,
    "covers_croatia": true,
    "croatia_named": false,
-   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted 31 days ago; seen on a job feed only, confirm the location on the company page",
+   "why": "remote, open to Europe or worldwide; pay not stated; asks 3 years; posted 32 days ago; seen on a job feed only, confirm the location on the company page",
    "is_new": false
   }
  ],
  "world_picks": [
+  {
+   "tier": "A",
+   "title": "Partnerships Manager (London)",
+   "company": "Reacher",
+   "place": "London  Remote",
+   "visa": "remote, other region",
+   "pay_eur_month": 37500,
+   "kind": "Job",
+   "remote": true,
+   "start": "n/a",
+   "lang_note": "",
+   "source": "ashby",
+   "years": 3,
+   "posted": "2026-12-14",
+   "fit": 31.6,
+   "url": "https://jobs.ashbyhq.com/reacher/a3e97587-ea52-4c1d-b87c-9cc8b399caae",
+   "yc": "Summer 2025",
+   "sponsor_register": null,
+   "verified": true,
+   "covers_croatia": null,
+   "croatia_named": false,
+   "why": "remote but tied to London  Remote: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 37500 a month (a range like this often applies to US locations, check); asks 3 years; posted 1 days ago",
+   "is_new": true
+  },
   {
    "tier": "B",
    "title": "AWS Partner Marketing Manager",
@@ -236,7 +262,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Remote, AMER  Remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 7 days ago",
+   "why": "remote but tied to Remote, AMER  Remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 8 days ago",
    "is_new": false
   },
   {
@@ -260,7 +286,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Washington D.C.  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: TRM Labs UK Ltd; pay stated about EUR 14250 a month (a range like this often applies to US locations, check); years not stated; posted 6 days ago",
+   "why": "remote but tied to Washington D.C.  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: TRM Labs UK Ltd; pay stated about EUR 14250 a month (a range like this often applies to US locations, check); years not stated; posted 7 days ago",
    "is_new": false
   },
   {
@@ -284,7 +310,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to United States  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: Kraken Technologies Limited; pay stated about EUR 6255 a month (a range like this often applies to US locations, check); asks 2 years; posted 25 days ago",
+   "why": "remote but tied to United States  Remote: ask whether they hire in Croatia or by contract before applying; UK licensed sponsor: Kraken Technologies Limited; pay stated about EUR 6255 a month (a range like this often applies to US locations, check); asks 2 years; posted 26 days ago",
    "is_new": false
   },
   {
@@ -308,7 +334,7 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Indonesia (Remote); Philippines (Remote): ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 62 days ago",
+   "why": "remote but tied to Indonesia (Remote); Philippines (Remote): ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 63 days ago",
    "is_new": false
   },
   {
@@ -332,86 +358,49 @@
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "remote but tied to Remote - USA: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 7554 a month; asks 2 years; posted 20 days ago; you already prepared an application at this company, check whether it was sent",
-   "is_new": false
-  },
-  {
-   "tier": "B",
-   "title": "Partnership Manager iGaming",
-   "company": "sumsub",
-   "place": "London United Kingdom remote",
-   "visa": "remote, other region",
-   "pay_eur_month": null,
-   "kind": "Job",
-   "remote": true,
-   "start": "n/a",
-   "lang_note": "",
-   "source": "teamtailor",
-   "years": 3,
-   "posted": "2026-10-26",
-   "fit": 24.9,
-   "url": "https://careers.sumsub.com/jobs/8620630-partnership-manager-igaming",
-   "yc": null,
-   "sponsor_register": null,
-   "verified": true,
-   "covers_croatia": null,
-   "croatia_named": false,
-   "why": "remote but tied to London United Kingdom remote: ask whether they hire in Croatia or by contract before applying; pay not stated; asks 3 years; posted 49 days ago",
+   "why": "remote but tied to Remote - USA: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 7554 a month; asks 2 years; posted 21 days ago; you already prepared an application at this company, check whether it was sent",
    "is_new": false
   }
  ],
  "remote_jobs_new": [],
- "other_new": [
-  {
-   "tier": "B",
-   "title": "GTM, AI-Native",
-   "company": "Parallel",
-   "place": "San Francisco or Palo Alto Austin, Texas New York, New York San Francisco Palo A",
-   "visa": "sponsors",
-   "pay_eur_month": null,
-   "kind": "Job",
-   "remote": false,
-   "start": "n/a",
-   "lang_note": "",
-   "source": "ashby",
-   "years": 3,
-   "posted": "2026-11-24",
-   "fit": 9.5,
-   "url": "https://jobs.ashbyhq.com/parallel/37c130d6-921c-4523-ad05-2073277f354d",
-   "yc": "Winter 2024",
-   "sponsor_register": "NL recognised sponsor: Parallel B.V.",
-   "verified": true,
-   "covers_croatia": null,
-   "croatia_named": false,
-   "why": "employer sponsors visas; NL recognised sponsor: Parallel B.V.; pay not stated; asks 3 years; posted 20 days ago"
-  }
- ],
+ "other_new": [],
  "new_roles": [
   {
-   "tier": "B",
-   "title": "GTM, AI-Native",
-   "company": "Parallel",
-   "place": "San Francisco or Palo Alto Austin, Texas New York, New York San Francisco Palo A",
-   "visa": "sponsors",
-   "pay_eur_month": null,
+   "tier": "A",
+   "title": "Partnerships Manager (London)",
+   "company": "Reacher",
+   "place": "London  Remote",
+   "visa": "remote, other region",
+   "pay_eur_month": 37500,
    "kind": "Job",
-   "remote": false,
+   "remote": true,
    "start": "n/a",
    "lang_note": "",
    "source": "ashby",
    "years": 3,
-   "posted": "2026-11-24",
-   "fit": 9.5,
-   "url": "https://jobs.ashbyhq.com/parallel/37c130d6-921c-4523-ad05-2073277f354d",
-   "yc": "Winter 2024",
-   "sponsor_register": "NL recognised sponsor: Parallel B.V.",
+   "posted": "2026-12-14",
+   "fit": 31.6,
+   "url": "https://jobs.ashbyhq.com/reacher/a3e97587-ea52-4c1d-b87c-9cc8b399caae",
+   "yc": "Summer 2025",
+   "sponsor_register": null,
    "verified": true,
    "covers_croatia": null,
    "croatia_named": false,
-   "why": "employer sponsors visas; NL recognised sponsor: Parallel B.V.; pay not stated; asks 3 years; posted 20 days ago"
+   "why": "remote but tied to London  Remote: ask whether they hire in Croatia or by contract before applying; pay stated about EUR 37500 a month (a range like this often applies to US locations, check); asks 3 years; posted 1 days ago"
   }
  ],
- "student_centre_new": [],
+ "student_centre_new": [
+  {
+   "id": 64915,
+   "title": "Asistent/Asistentica u ra\u010dunovodstvu",
+   "company": "Syngenta Agro d.o.o.",
+   "pay": "9,00 EUR",
+   "hours": "24 sata (3 dana) tjedno",
+   "closes": "2026-12-31",
+   "apply": "Prijave sa kratkim \u017eivotopisom i kontakt podacima mo\u017eete poslati na e-mail: krunoslava.kontent@syngenta.com i svetlana.tepsic@syngenta.com",
+   "url": "https://www.sczg.unizg.hr/en/poslovi/asistent-asistentica-u-racunovodstvu"
+  }
+ ],
  "student_centre_closing_3_days": [
   {
    "id": 64760,
@@ -452,16 +441,6 @@
    "closes": "2026-12-15",
    "apply": "molimo da prijavu sa \u017eivotopisom po\u0161aljete na email: maja.mucnjakharamincic@nexigroup.com",
    "url": "https://www.sczg.unizg.hr/en/poslovi/studentski-referent-u-chargeback-timu-m-z"
-  },
-  {
-   "id": 64251,
-   "title": "Administrator/ica u uredu udruge",
-   "company": "Udruga Nikola Tesla - Genij za budu\u0107nost",
-   "pay": "7,50 EUR",
-   "hours": "1-2 puta tjedno, s trajanjem ovisno o koli\u010dini posla koji je potrebno obaviti",
-   "closes": "2026-12-14",
-   "apply": "Nazvati na broj: 091/2022-449; predsjednica@unt-genius.hr",
-   "url": "https://www.sczg.unizg.hr/en/poslovi/administrator-ica-u-uredu-udruge"
   },
   {
    "id": 64155,
