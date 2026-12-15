@@ -1146,15 +1146,27 @@
     "notes": [
      "contract rather than employee"
     ],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "stakeholder"
+    ]
    },
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": 1.5,
@@ -1793,17 +1805,29 @@
     "notes": [
      "contract rather than employee"
     ],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "stakeholder"
+    ]
    },
    "fit": 7.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": 1.0,
@@ -3187,28 +3211,41 @@
    "source": "Himalayas, listing open until 24 Jan 2027",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 8.5,
     "conf": "Medium",
     "parts": {
      "role": 3.5,
      "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "commission",
+     "lifecycle",
+     "tracking"
+    ]
    },
-   "fit": 7.5,
+   "fit": 8.5,
    "below": false,
    "check": {
-    "tier": "Check first",
-    "good": [],
-    "check": [
-     "text not read"
-    ]
+    "tier": "Looks live",
+    "good": [
+     "detailed description"
+    ],
+    "check": []
    }
   },
   {
@@ -3309,6 +3346,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -3411,11 +3449,13 @@
    "fit": 5.0,
    "below": true,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
      "detailed description"
     ],
-    "check": []
+    "check": [
+     "older than three weeks"
+    ]
    },
    "fitAdjust": -1.5,
    "adjustWhy": "Wants 2 to 4 years of daily paid social buying and tag setup, and seems to hire only where Kinsta has an entity (UK or Hungary in Europe)."
@@ -3642,17 +3682,20 @@
     "notes": [
      "contract rather than employee"
     ],
-    "have": [],
-    "missing": []
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "account management"
+    ]
    },
    "fit": 6.0,
    "below": true,
    "check": {
-    "tier": "Check first",
+    "tier": "Looks live",
     "good": [],
-    "check": [
-     "text not read"
-    ]
+    "check": []
    },
    "fitAdjust": -1.0,
    "adjustWhy": "Asks for experience leading an account team, which he has not done, and it is a contractor role at modest pay."
@@ -3677,28 +3720,36 @@
    "source": "Himalayas",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 8.5,
     "conf": "Medium",
     "parts": {
      "role": 2.5,
      "level": 2.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
-   },
-   "fit": 5.5,
-   "below": true,
-   "check": {
-    "tier": "Check first",
-    "good": [],
-    "check": [
-     "text not read"
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "account management"
     ]
+   },
+   "fit": 6.5,
+   "below": false,
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "detailed description"
+    ],
+    "check": []
    },
    "fitAdjust": -2.0,
    "adjustWhy": "Requires 3+ years of B2B sales in the travel industry, which he lacks, and it is a quota driven field sales role with about 50% travel."
@@ -4366,5 +4417,5 @@
    }
   }
  ],
- "rated": "14 Dec 2026 05:04 UTC"
+ "rated": "15 Dec 2026 05:03 UTC"
 }

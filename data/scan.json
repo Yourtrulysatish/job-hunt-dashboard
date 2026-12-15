@@ -1,59 +1,7 @@
 {
- "generated": "14 Dec 2026 05:04 UTC",
- "count": 21,
+ "generated": "15 Dec 2026 05:03 UTC",
+ "count": 14,
  "items": [
-  {
-   "id": "a90885b55e5",
-   "title": "Alliances & Channels Sales Executive - Healthcare",
-   "company": "BC Platforms",
-   "country": "Ireland",
-   "region": "e",
-   "tier": "auto",
-   "fit": 8.0,
-   "rating": {
-    "fit": 8.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "commission",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-06",
-   "firstSeen": "2026-12-07",
-   "url": "https://himalayas.app/companies/bc-platforms/jobs/alliances-channels-sales-executive-healthcare?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
   {
    "id": "aa126be2267",
    "title": "EMEA Business Development",
@@ -106,7 +54,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -253,151 +201,6 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
-   "id": "a5b8964bbf7",
-   "title": "Social Media Manager (Europe)",
-   "company": "Elavate",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.8,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 1.0,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "testing"
-    ],
-    "missing": []
-   },
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-14",
-   "url": "https://himalayas.app/companies/elavate/jobs/social-media-manager-europe?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "aa65e327305",
-   "title": "Business Development Manager - Parking Solutions",
-   "company": "Modaxo",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "content and social",
-     "crm",
-     "negotiation"
-    ],
-    "missing": [
-     "api",
-     "commission",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-13",
-   "firstSeen": "2026-12-14",
-   "url": "https://himalayas.app/companies/modaxo/jobs/business-development-manager-parking-solutions?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a203acc693f",
-   "title": "Performance Marketing Manager",
-   "company": "Jobble",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "paid media"
-    ],
-    "missing": [
-     "account management",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-13",
-   "firstSeen": "2026-12-14",
-   "url": "https://himalayas.app/companies/jobble/jobs/performance-marketing-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
    "id": "a462ac9f581",
    "title": "Business Development Enablement Manager",
    "company": "Checkout.com",
@@ -449,6 +252,50 @@
    "mode": "Hybrid or office"
   },
   {
+   "id": "a5513533191",
+   "title": "Social Media Manager (Europe)",
+   "company": "Elavate",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 1.0,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "content and social",
+     "testing"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-13",
+   "firstSeen": "2026-12-13",
+   "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "af31600ca46",
    "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
    "company": "Huzzle",
@@ -494,157 +341,9 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "a48e1bb180f",
-   "title": "Channel Account Manager - UKI Resellers",
-   "company": "Monday.com",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.3,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "api",
-     "go-to-market",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-12",
-   "firstSeen": "2026-12-13",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/channel-account-manager-uki-resellers-london-161246",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a3e1bc52c7b",
-   "title": "Business Development Manager - Growth Sports",
-   "company": "Hawkeyeinnovations",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "content and social",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hawkeyeinnovations/business-development-manager-growth-sports-basingstoke-220916",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a88803a4c5f",
-   "title": "Business Development Manager (IT Outsourcing)",
-   "company": "5Blue Software",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "url": "https://himalayas.app/companies/5blue-software/jobs/business-development-manager-it-outsourcing-3308025962?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a75d9ffbd29",
@@ -686,55 +385,6 @@
    "source": "himalayas",
    "flags": [
     "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "adb50640685",
-   "title": "Channel Marketing Program Senior Specialist EMEA - Bluebeam - UK",
-   "company": "nemetschek",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.8,
-     "level": 1.5,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "lifecycle",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "url": "https://himalayas.app/companies/nemetschek/jobs/channel-marketing-program-senior-specialist-emea-bluebeam-uk?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 4+ years"
    ],
    "check": {
     "tier": "Looks live",
