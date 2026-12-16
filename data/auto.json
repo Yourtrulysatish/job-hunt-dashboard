@@ -1,48 +1,47 @@
 {
- "generated": "15 Dec 2026 05:03 UTC",
- "count": 19,
+ "generated": "16 Dec 2026 05:03 UTC",
+ "count": 18,
  "items": [
   {
-   "id": "aea2565cf0f",
-   "title": "ðï¸Affiliate Manager Sales Manager Job Code 179582160868857",
-   "company": "Coconut",
+   "id": "a1ebd02cbab",
+   "title": "Senior Account Manager / Affiliate Manager (Dating) | Remote (Europe, ±3h CET ov",
+   "company": "Adhoq",
    "country": "Remote",
    "region": "r",
    "tier": "auto",
-   "fit": 9.0,
+   "fit": 8.5,
    "rating": {
-    "fit": 9.0,
-    "conf": "High",
+    "fit": 8.5,
+    "conf": "Medium",
     "parts": {
      "role": 3.5,
-     "level": 2.0,
+     "level": 1.5,
      "place": 2.0,
-     "pay": 0.6,
-     "sector": 0.7,
+     "pay": 0.5,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
     "have": [
      "affiliate",
      "analytics",
-     "content and social",
+     "business development",
      "negotiation",
-     "paid media",
-     "partnerships"
+     "paid media"
     ],
     "missing": [
      "account management",
      "api",
-     "lead generation",
+     "impact",
      "tracking"
     ]
    },
-   "posted": "2026-12-09",
-   "firstSeen": "2026-12-11",
-   "url": "https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807",
-   "source": "remoteok",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "url": "https://himalayas.app/companies/adhoq/jobs/senior-account-manager-affiliate-manager-dating-remote-europe-3h-cet-ov?utm_source=api",
+   "source": "himalayas",
    "flags": [
-    "asks up to 2+ years"
+    "asks up to 3+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -52,7 +51,7 @@
     ],
     "check": []
    },
-   "new": false,
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -91,58 +90,6 @@
    "source": "himalayas",
    "flags": [
     "asks up to 4+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a2f3499cb85",
-   "title": "Partnerships Manager",
-   "company": "Deblock",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 8.5,
-   "rating": {
-    "fit": 8.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 2.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "content and social",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "attribution",
-     "retention",
-     "sql"
-    ]
-   },
-   "posted": "2026-12-09",
-   "firstSeen": "2026-12-10",
-   "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-   "source": "remoteok",
-   "flags": [
-    "asks up to 3+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -206,60 +153,7 @@
     ],
     "check": []
    },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a531c733caa",
-   "title": "Senior Account Manager / Affiliate Manager (Dating) | Remote (Europe, ±3h CET overlap)",
-   "company": "Adhoq",
-   "country": "United Kingdom",
-   "region": "r",
-   "tier": "auto",
-   "fit": 8.0,
-   "rating": {
-    "fit": 8.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.5,
-     "place": 1.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "business development",
-     "negotiation",
-     "paid media"
-    ],
-    "missing": [
-     "account management",
-     "api",
-     "impact",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-15",
-   "firstSeen": "2026-12-15",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/adhoq/senior-account-manager-affiliate-manager-dating-remote-europe-3h-cet-overlap-london-214840",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -362,58 +256,9 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "a0f94f6e892",
-   "title": "Business Development Manager",
-   "company": "Decisionfocus",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "go-to-market"
-    ]
-   },
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-15",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/decisionfocus/business-development-manager-london-276339",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 4+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   },
   {
    "id": "a7ac35b3a36",
@@ -568,7 +413,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -681,6 +525,97 @@
    "mode": "Hybrid or office"
   },
   {
+   "id": "a77d008d9ad",
+   "title": "(Senior) Strategic Partner Manager   (f/m/d)",
+   "company": "Moss",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 0.5,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "integration",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-16",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/moss/senior-strategic-partner-manager-london-492224",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a4184510af7",
+   "title": "Agency Partnerships Manager",
+   "company": "Lemrock",
+   "country": "France",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "negotiation"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-16",
+   "url": "https://www.arbeitnow.fr/jobs/companies/lemrock/agency-partnerships-manager-paris-78252",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "a8bfb48a094",
    "title": "Cloud & Strategic Partnerships Manager (EMEA, Remote)",
    "company": "Victoria Metrics Inc",
@@ -725,7 +660,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -973,7 +908,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []

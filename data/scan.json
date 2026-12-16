@@ -1,7 +1,111 @@
 {
- "generated": "15 Dec 2026 05:03 UTC",
- "count": 14,
+ "generated": "16 Dec 2026 05:03 UTC",
+ "count": 16,
  "items": [
+  {
+   "id": "ab1c932d2de",
+   "title": "Channel Account Manager - DACH",
+   "company": "Doppel",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.8,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "commission",
+     "enterprise",
+     "go-to-market",
+     "impact",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "url": "https://himalayas.app/companies/doppel/jobs/channel-account-manager-dach?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a22a8947495",
+   "title": "Marketing Manager, Marketing & Analytics",
+   "company": "Leap Event Technology",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "business development",
+     "content and social",
+     "crm",
+     "paid media",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "impact",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "url": "https://himalayas.app/companies/leap-event-technology/jobs/marketing-manager-marketing-analytics?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 2+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
   {
    "id": "aa126be2267",
    "title": "EMEA Business Development",
@@ -46,56 +150,6 @@
    "flags": [
     "asks up to 5+ years"
    ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a94d688620d",
-   "title": "Paid Media Specialist",
-   "company": "Noventra Group Europe",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.8,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 1.0,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "paid media",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "attribution",
-     "impact",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-08",
-   "firstSeen": "2026-12-10",
-   "url": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
-   "source": "remoteok",
-   "flags": [],
    "check": {
     "tier": "Looks live",
     "good": [
@@ -201,10 +255,10 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
-   "id": "a462ac9f581",
-   "title": "Business Development Enablement Manager",
-   "company": "Checkout.com",
-   "country": "United Kingdom",
+   "id": "ad1e5574903",
+   "title": "Data Partnerships Lead",
+   "company": "Uncovr",
+   "country": "France",
    "region": "e",
    "tier": "auto",
    "fit": 6.5,
@@ -212,31 +266,27 @@
     "fit": 6.5,
     "conf": "Medium",
     "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 0.9,
+     "role": 3.0,
+     "level": 0.5,
+     "place": 0.8,
      "pay": 0.5,
      "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
     "have": [
-     "analytics",
-     "b2b",
      "business development",
-     "crm"
+     "negotiation",
+     "partnerships"
     ],
     "missing": [
-     "account management",
-     "api",
-     "enterprise",
      "impact",
      "stakeholder"
     ]
    },
-   "posted": "2026-12-13",
-   "firstSeen": "2026-12-14",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/business-development-enablement-manager-london-127271",
+   "posted": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-partnerships-lead-paris-444803",
    "source": "arbeitnow",
    "flags": [],
    "check": {
@@ -248,8 +298,60 @@
     "check": []
    },
    "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a93400d0eed",
+   "title": "Partnerships Manager (London)",
+   "company": "Reacher",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 0.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "b2b",
+     "business development",
+     "content and social",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "enterprise",
+     "gtm",
+     "impact"
+    ]
+   },
+   "posted": "2026-12-15",
+   "firstSeen": "2026-12-16",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/reacher/partnerships-manager-london-114951",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 6+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a5513533191",
@@ -630,7 +732,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []

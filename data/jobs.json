@@ -3420,41 +3420,28 @@
    "source": "Lever, company posting",
    "read": true,
    "rating": {
-    "fit": 6.5,
+    "fit": 6.0,
     "conf": "Medium",
     "parts": {
      "role": 1.8,
      "level": 2.0,
      "place": 0.8,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "content and social",
-     "crm",
-     "paid media",
-     "testing"
-    ],
-    "missing": [
-     "attribution",
-     "lead generation",
-     "looker",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 5.0,
+   "fit": 4.5,
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": -1.5,
@@ -3794,6 +3781,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    }
@@ -3838,9 +3826,7 @@
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -4417,5 +4403,5 @@
    }
   }
  ],
- "rated": "15 Dec 2026 05:03 UTC"
+ "rated": "16 Dec 2026 05:03 UTC"
 }
