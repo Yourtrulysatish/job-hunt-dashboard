@@ -1,6 +1,6 @@
 {
- "generated": "16 Dec 2026 05:03 UTC",
- "count": 16,
+ "generated": "17 Dec 2026 05:03 UTC",
+ "count": 14,
  "items": [
   {
    "id": "ab1c932d2de",
@@ -40,59 +40,6 @@
    "source": "himalayas",
    "flags": [
     "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a22a8947495",
-   "title": "Marketing Manager, Marketing & Analytics",
-   "company": "Leap Event Technology",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.5,
-     "level": 2.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "business development",
-     "content and social",
-     "crm",
-     "paid media",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "impact",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-16",
-   "firstSeen": "2026-12-16",
-   "url": "https://himalayas.app/companies/leap-event-technology/jobs/marketing-manager-marketing-analytics?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 2+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -255,6 +202,54 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
+   "id": "a62b0dcf15d",
+   "title": "Business Development Manager",
+   "company": "iwoca",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "content and social"
+    ],
+    "missing": [
+     "impact",
+     "integration",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "url": "https://himalayas.app/companies/iwoca/jobs/business-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "ad1e5574903",
    "title": "Data Partnerships Lead",
    "company": "Uncovr",
@@ -301,59 +296,6 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "a93400d0eed",
-   "title": "Partnerships Manager (London)",
-   "company": "Reacher",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 0.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "business development",
-     "content and social",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "account management",
-     "enterprise",
-     "gtm",
-     "impact"
-    ]
-   },
-   "posted": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/reacher/partnerships-manager-london-114951",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 6+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
    "id": "a5513533191",
    "title": "Social Media Manager (Europe)",
    "company": "Elavate",
@@ -384,56 +326,6 @@
    "firstSeen": "2026-12-13",
    "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "af31600ca46",
-   "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
-   "company": "Huzzle",
-   "country": "Netherlands",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 1.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships",
-     "seo"
-    ],
-    "missing": [
-     "api",
-     "lead generation"
-    ]
-   },
-   "posted": "2026-12-12",
-   "firstSeen": "2026-12-13",
-   "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-495494",
-   "source": "arbeitnow",
    "flags": [],
    "check": {
     "tier": "Looks live",
