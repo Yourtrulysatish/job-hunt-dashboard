@@ -1,7 +1,56 @@
 {
- "generated": "17 Dec 2026 05:03 UTC",
- "count": 16,
+ "generated": "18 Dec 2026 05:03 UTC",
+ "count": 14,
  "items": [
+  {
+   "id": "aaec3e4b7dd",
+   "title": "Business Development & Partnerships Associate",
+   "company": "Toumana Consulting",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.5,
+   "rating": {
+    "fit": 8.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.6,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "paid media",
+     "partnerships"
+    ],
+    "missing": [
+     "commission"
+    ]
+   },
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "url": "https://himalayas.app/companies/toumana-consulting/jobs/business-development-partnerships-associate?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
   {
    "id": "a78895f7082",
    "title": "Senior Account Manager / Affiliate Manager | Remote (Europe, ±3h CET overlap)",
@@ -104,7 +153,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -157,10 +206,10 @@
    "mode": "Remote"
   },
   {
-   "id": "a7f0d1ead4c",
-   "title": "Banking & Payments Partnerships Manager",
-   "company": "Evotym",
-   "country": "Lithuania",
+   "id": "a69befd55c4",
+   "title": "Technical Partner Manager, Platform & Technology Partners - London",
+   "company": "Gorgias",
+   "country": "United Kingdom",
    "region": "e",
    "tier": "auto",
    "fit": 8.0,
@@ -170,30 +219,35 @@
     "parts": {
      "role": 3.0,
      "level": 2.0,
-     "place": 0.8,
+     "place": 0.9,
      "pay": 0.5,
      "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
     "have": [
+     "analytics",
      "b2b",
-     "business development",
      "crm",
-     "negotiation",
-     "partnerships",
-     "web3"
+     "partnerships"
     ],
     "missing": [
-     "impact"
+     "account management",
+     "api",
+     "commission",
+     "enterprise",
+     "go-to-market",
+     "gtm",
+     "integration",
+     "stakeholder"
     ]
    },
-   "posted": "2026-12-14",
-   "firstSeen": "2026-12-15",
-   "url": "https://himalayas.app/companies/evotym/jobs/banking-payments-partnerships-manager-6962683901?utm_source=api",
-   "source": "himalayas",
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gorgias/technical-partner-manager-platform-technology-partners-london-388545",
+   "source": "arbeitnow",
    "flags": [
-    "asks up to 3+ years"
+    "asks up to 2+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -203,8 +257,9 @@
     ],
     "check": []
    },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
   },
   {
    "id": "a440dd072ab",
@@ -234,7 +289,7 @@
     ],
     "missing": []
    },
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "firstSeen": "2026-12-17",
    "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager?utm_source=api",
    "source": "himalayas",
@@ -408,208 +463,6 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "aafc883a9cb",
-   "title": "SME Sales Manager (Affiliate Marketing)",
-   "company": "awin",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "awin",
-     "impact",
-     "integration",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-11-30",
-   "firstSeen": "2026-12-01",
-   "url": "https://boards.greenhouse.io/awin/jobs/8219208003?gh_jid=8219208003",
-   "source": "greenhouse",
-   "flags": [
-    "asks up to 2+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a7c954f64c7",
-   "title": "Sales Manager (Affiliate Marketing)",
-   "company": "awin",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "awin",
-     "impact",
-     "integration",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-11-25",
-   "firstSeen": "2026-11-26",
-   "url": "https://boards.greenhouse.io/awin/jobs/8217037003?gh_jid=8217037003",
-   "source": "greenhouse",
-   "flags": [
-    "asks up to 2+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "ad9a114463c",
-   "title": "Business Development Manager (Inixion)",
-   "company": "Pine Services Group",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "business development",
-     "content and social",
-     "crm",
-     "negotiation"
-    ],
-    "missing": [
-     "account management",
-     "commission",
-     "go-to-market",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-16",
-   "firstSeen": "2026-12-17",
-   "url": "https://jobicy.com/jobs/169296-business-development-manager-inixion",
-   "source": "jobicy",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a4184510af7",
-   "title": "Agency Partnerships Manager",
-   "company": "Lemrock",
-   "country": "France",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "negotiation"
-    ],
-    "missing": []
-   },
-   "posted": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lemrock/agency-partnerships-manager-paris-78252",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
    "id": "a8bfb48a094",
    "title": "Cloud & Strategic Partnerships Manager (EMEA, Remote)",
    "company": "Victoria Metrics Inc",
@@ -708,6 +561,57 @@
    },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "abfc2d57130",
+   "title": "Senior Partner Manager - Alliances (DACH)",
+   "company": "Datadog",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "content and social",
+     "partnerships"
+    ],
+    "missing": [
+     "go-to-market",
+     "gtm",
+     "impact",
+     "integration"
+    ]
+   },
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-13",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
+   "source": "remoteok",
+   "flags": [
+    "asks up to 6+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "ae55591ecdb",
