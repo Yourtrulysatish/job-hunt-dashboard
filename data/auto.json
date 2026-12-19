@@ -1,5 +1,5 @@
 {
- "generated": "18 Dec 2026 05:03 UTC",
+ "generated": "19 Dec 2026 05:04 UTC",
  "count": 14,
  "items": [
   {
@@ -100,7 +100,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -206,48 +206,45 @@
    "mode": "Remote"
   },
   {
-   "id": "a69befd55c4",
-   "title": "Technical Partner Manager, Platform & Technology Partners - London",
-   "company": "Gorgias",
-   "country": "United Kingdom",
-   "region": "e",
+   "id": "a0095494bf0",
+   "title": "Partnerships Lead, Europe",
+   "company": "Ad-Shield",
+   "country": "Remote",
+   "region": "r",
    "tier": "auto",
    "fit": 8.0,
    "rating": {
     "fit": 8.0,
     "conf": "Medium",
     "parts": {
-     "role": 3.0,
-     "level": 2.0,
-     "place": 0.9,
+     "role": 3.5,
+     "level": 1.5,
+     "place": 2.0,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
     "have": [
      "analytics",
      "b2b",
-     "crm",
      "partnerships"
     ],
     "missing": [
      "account management",
-     "api",
-     "commission",
-     "enterprise",
-     "go-to-market",
-     "gtm",
+     "impact",
      "integration",
+     "retention",
+     "revenue share",
      "stakeholder"
     ]
    },
    "posted": "2026-12-18",
-   "firstSeen": "2026-12-18",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gorgias/technical-partner-manager-platform-technology-partners-london-388545",
-   "source": "arbeitnow",
+   "firstSeen": "2026-12-19",
+   "url": "https://himalayas.app/companies/ad-shield/jobs/partnerships-lead-europe?utm_source=api",
+   "source": "himalayas",
    "flags": [
-    "asks up to 2+ years"
+    "asks up to 3+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -259,11 +256,60 @@
    },
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
+   "mode": "Remote"
+  },
+  {
+   "id": "a1c2f564892",
+   "title": "Business Development Manager – Growth & Partnerships",
+   "company": "Alecto",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-19",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/alecto/business-development-manager-growth-partnerships-uk-176907",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a440dd072ab",
-   "title": "SEO and Partnerships Lead",
+   "title": "SEO and Partnerships Lead (Remote, India)",
    "company": "Awesome Solutions",
    "country": "Remote",
    "region": "r",
@@ -282,14 +328,15 @@
     },
     "notes": [],
     "have": [
-     "analytics",
      "content and social",
      "partnerships",
      "seo"
     ],
-    "missing": []
+    "missing": [
+     "tracking"
+    ]
    },
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "firstSeen": "2026-12-17",
    "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager?utm_source=api",
    "source": "himalayas",
@@ -307,6 +354,58 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
+  },
+  {
+   "id": "a1f857254e7",
+   "title": "Affiliate Account Specialist",
+   "company": "Quantum",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "paid media",
+     "testing"
+    ],
+    "missing": [
+     "account management",
+     "impact",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-19",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/affiliate-account-specialist-london-96161",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 2+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
   },
   {
    "id": "ac9459983c5",
@@ -352,63 +451,9 @@
     ],
     "check": []
    },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a7ac35b3a36",
-   "title": "Business Development Manager",
-   "company": "Team Up Services",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 2.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "enterprise",
-     "lead generation",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-09",
-   "firstSeen": "2026-12-10",
-   "url": "https://himalayas.app/companies/team-up-services/jobs/business-development-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 4+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
+   "mode": "Hybrid or office"
   },
   {
    "id": "ab92a015b13",
@@ -561,57 +606,6 @@
    },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "abfc2d57130",
-   "title": "Senior Partner Manager - Alliances (DACH)",
-   "company": "Datadog",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "content and social",
-     "partnerships"
-    ],
-    "missing": [
-     "go-to-market",
-     "gtm",
-     "impact",
-     "integration"
-    ]
-   },
-   "posted": "2026-12-12",
-   "firstSeen": "2026-12-13",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
-   "source": "remoteok",
-   "flags": [
-    "asks up to 6+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
   },
   {
    "id": "ae55591ecdb",

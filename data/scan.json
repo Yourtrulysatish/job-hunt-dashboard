@@ -1,6 +1,6 @@
 {
- "generated": "18 Dec 2026 05:03 UTC",
- "count": 18,
+ "generated": "19 Dec 2026 05:04 UTC",
+ "count": 17,
  "items": [
   {
    "id": "ab1c932d2de",
@@ -52,6 +52,55 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
+  },
+  {
+   "id": "ac65121f29a",
+   "title": "Business Relationship Manager – Growth & Partnerships",
+   "company": "Alecto",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "retention",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-19",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/alecto/business-relationship-manager-growth-partnerships-uk-256106",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
   },
   {
    "id": "aa126be2267",
@@ -253,9 +302,96 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
-   "id": "a4d052db62e",
-   "title": "Business Development Manager",
-   "company": "iwoca",
+   "id": "ab55e533a59",
+   "title": "Business Development Manager - Commercial Roofing",
+   "company": "H.B. Fuller",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "negotiation"
+    ],
+    "missing": [
+     "account management"
+    ]
+   },
+   "posted": "2026-12-19",
+   "firstSeen": "2026-12-19",
+   "url": "https://himalayas.app/companies/h-b-fuller/jobs/business-development-manager-commercial-roofing?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "af4ff438ace",
+   "title": "Business Development MAnager",
+   "company": "Chubb",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [],
+    "missing": []
+   },
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-19",
+   "url": "https://himalayas.app/companies/chubbfs/jobs/business-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 0+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a12e4b881fd",
+   "title": "Business Development Executive",
+   "company": "Allica Bank",
    "country": "United Kingdom",
    "region": "e",
    "tier": "auto",
@@ -266,7 +402,7 @@
     "parts": {
      "role": 2.5,
      "level": 1.0,
-     "place": 0.8,
+     "place": 0.9,
      "pay": 0.5,
      "sector": 1.5,
      "flags": -0.0
@@ -276,66 +412,18 @@
      "analytics",
      "b2b",
      "business development",
-     "content and social"
+     "crm"
     ],
     "missing": [
-     "commission",
-     "impact",
-     "integration",
+     "lead generation",
      "stakeholder"
     ]
    },
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-18",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/business-development-manager-london-469710",
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-19",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/business-development-executive-london-197623",
    "source": "arbeitnow",
    "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a505d073be7",
-   "title": "NHS Partnerships Manager",
-   "company": "GP Triage",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.5
-    },
-    "notes": [
-     "needs existing right to work"
-    ],
-    "have": [],
-    "missing": [
-     "commission",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-18",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/nhs-partnerships-manager-birmingham-47124",
-   "source": "arbeitnow",
-   "flags": [
-    "needs right to work"
-   ],
    "check": {
     "tier": "Looks live",
     "good": [
@@ -349,61 +437,11 @@
    "mode": "Hybrid or office"
   },
   {
-   "id": "afe4d078fef",
-   "title": "Channel Partner Manager",
-   "company": "Hiya",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "commission",
-     "enterprise",
-     "impact",
-     "integration"
-    ]
-   },
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-18",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hiya/channel-partner-manager-london-23020",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "adfdaed8f85",
-   "title": "Business Development Manager",
-   "company": "Amiqus",
-   "country": "United Kingdom",
-   "region": "e",
+   "id": "a0534b6bbd3",
+   "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
+   "company": "Huzzle",
+   "country": "Netherlands",
+   "region": "r",
    "tier": "auto",
    "fit": 6.5,
    "rating": {
@@ -412,7 +450,7 @@
     "parts": {
      "role": 2.5,
      "level": 1.0,
-     "place": 0.8,
+     "place": 1.0,
      "pay": 0.5,
      "sector": 1.5,
      "flags": -0.0
@@ -423,63 +461,17 @@
      "b2b",
      "business development",
      "crm",
-     "negotiation",
-     "partnerships"
+     "partnerships",
+     "seo"
     ],
     "missing": [
-     "impact",
-     "stakeholder"
+     "api",
+     "lead generation"
     ]
    },
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-18",
-   "url": "https://himalayas.app/companies/amiqus/jobs/business-development-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "ad1e5574903",
-   "title": "Data Partnerships Lead",
-   "company": "Uncovr",
-   "country": "France",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.5,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-16",
-   "firstSeen": "2026-12-16",
-   "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-partnerships-lead-paris-444803",
+   "posted": "2026-12-18",
+   "firstSeen": "2026-12-19",
+   "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784",
    "source": "arbeitnow",
    "flags": [],
    "check": {
@@ -490,8 +482,9 @@
     ],
     "check": []
    },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "a5513533191",
@@ -536,58 +529,6 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "a75d9ffbd29",
-   "title": "Channel Sales Manager",
-   "company": "SPS Commerce",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.3,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "business development",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "commission",
-     "go-to-market",
-     "impact",
-     "lead generation"
-    ]
-   },
-   "posted": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "url": "https://himalayas.app/companies/sps-commerce/jobs/channel-sales-manager-8417645934?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a3f49a40349",
@@ -776,7 +717,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
