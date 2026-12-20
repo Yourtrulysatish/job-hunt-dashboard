@@ -1,5 +1,5 @@
 {
- "generated": "19 Dec 2026 05:04 UTC",
+ "generated": "20 Dec 2026 05:03 UTC",
  "count": 14,
  "items": [
   {
@@ -47,7 +47,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -259,6 +259,55 @@
    "mode": "Remote"
   },
   {
+   "id": "ada4f068a25",
+   "title": "Affiliate & Streamer Community Manager I Imagine Live",
+   "company": "Digitain",
+   "country": "Malta",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-20",
+   "firstSeen": "2026-12-20",
+   "url": "https://himalayas.app/companies/digitain/jobs/affiliate-streamer-community-manager-i-imagine-live?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "a1c2f564892",
    "title": "Business Development Manager – Growth & Partnerships",
    "company": "Alecto",
@@ -308,106 +357,6 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "a440dd072ab",
-   "title": "SEO and Partnerships Lead (Remote, India)",
-   "company": "Awesome Solutions",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.5,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "content and social",
-     "partnerships",
-     "seo"
-    ],
-    "missing": [
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-18",
-   "firstSeen": "2026-12-17",
-   "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a1f857254e7",
-   "title": "Affiliate Account Specialist",
-   "company": "Quantum",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "paid media",
-     "testing"
-    ],
-    "missing": [
-     "account management",
-     "impact",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-18",
-   "firstSeen": "2026-12-19",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/affiliate-account-specialist-london-96161",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 2+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
    "id": "ac9459983c5",
    "title": "Adventure Experience & Partnerships Manager",
    "company": "Flash Pack",
@@ -454,6 +403,60 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
+  },
+  {
+   "id": "a7ac35b3a36",
+   "title": "Business Development Manager",
+   "company": "Team Up Services",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "enterprise",
+     "lead generation",
+     "stakeholder",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-10",
+   "url": "https://himalayas.app/companies/team-up-services/jobs/business-development-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "ab92a015b13",
