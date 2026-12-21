@@ -1146,27 +1146,15 @@
     "notes": [
      "contract rather than employee"
     ],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "stakeholder"
-    ]
+    "have": [],
+    "missing": []
    },
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": 1.5,
@@ -1805,29 +1793,17 @@
     "notes": [
      "contract rather than employee"
     ],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "stakeholder"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": 1.0,
@@ -4278,9 +4254,7 @@
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
@@ -4337,5 +4311,5 @@
    }
   }
  ],
- "rated": "20 Dec 2026 05:03 UTC"
+ "rated": "21 Dec 2026 05:03 UTC"
 }

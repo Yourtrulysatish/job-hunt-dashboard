@@ -1,6 +1,6 @@
 {
- "generated": "20 Dec 2026 05:03 UTC",
- "count": 14,
+ "generated": "21 Dec 2026 05:03 UTC",
+ "count": 11,
  "items": [
   {
    "id": "aaec3e4b7dd",
@@ -254,107 +254,9 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "ada4f068a25",
-   "title": "Affiliate & Streamer Community Manager I Imagine Live",
-   "company": "Digitain",
-   "country": "Malta",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "content and social",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-20",
-   "firstSeen": "2026-12-20",
-   "url": "https://himalayas.app/companies/digitain/jobs/affiliate-streamer-community-manager-i-imagine-live?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a1c2f564892",
-   "title": "Business Development Manager – Growth & Partnerships",
-   "company": "Alecto",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-18",
-   "firstSeen": "2026-12-19",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/alecto/business-development-manager-growth-partnerships-uk-176907",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "ac9459983c5",
@@ -403,60 +305,6 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
-  },
-  {
-   "id": "a7ac35b3a36",
-   "title": "Business Development Manager",
-   "company": "Team Up Services",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 2.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "enterprise",
-     "lead generation",
-     "stakeholder",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-09",
-   "firstSeen": "2026-12-10",
-   "url": "https://himalayas.app/companies/team-up-services/jobs/business-development-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 4+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
   },
   {
    "id": "ab92a015b13",
