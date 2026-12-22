@@ -1840,17 +1840,30 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "attribution",
+     "impact",
+     "stakeholder",
+     "tracking"
+    ]
    },
    "fit": 7.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": -1.0,
@@ -4159,7 +4172,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -4302,14 +4314,12 @@
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [
-     "posted in the last two weeks"
-    ],
+    "good": [],
     "check": [
      "text not read"
     ]
    }
   }
  ],
- "rated": "21 Dec 2026 05:03 UTC"
+ "rated": "22 Dec 2026 05:03 UTC"
 }

@@ -1,6 +1,6 @@
 {
- "generated": "21 Dec 2026 05:03 UTC",
- "count": 16,
+ "generated": "22 Dec 2026 05:03 UTC",
+ "count": 18,
  "items": [
   {
    "id": "ab1c932d2de",
@@ -108,6 +108,59 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
+  },
+  {
+   "id": "adee44fcc9e",
+   "title": "Strategic Program Manager, Partnerships & GTM",
+   "company": "adyen",
+   "country": "Netherlands",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "account management",
+     "attribution",
+     "gtm",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-21",
+   "firstSeen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8505924",
+   "source": "greenhouse",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a3eb9aedf35",
@@ -253,6 +306,50 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
+   "id": "a11267508a8",
+   "title": "Business Development Manager – Plastics Recycling & Materials",
+   "company": "Astrantia Talent",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "business development",
+     "negotiation"
+    ],
+    "missing": [
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-21",
+   "firstSeen": "2026-12-22",
+   "url": "https://himalayas.app/companies/astrantia-talent/jobs/business-development-manager-plastics-recycling-materials?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "ab0de00339d",
    "title": "Business Development Manager (m/w/d)",
    "company": "Iwoca.co.uk",
@@ -392,7 +489,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
