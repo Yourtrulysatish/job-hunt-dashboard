@@ -3072,15 +3072,22 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "analytics",
+     "paid media",
+     "testing"
+    ],
+    "missing": [
+     "impact"
+    ]
    },
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": -2.0,
@@ -3780,6 +3787,7 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    },
@@ -4115,7 +4123,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -4321,5 +4328,5 @@
    }
   }
  ],
- "rated": "22 Dec 2026 05:03 UTC"
+ "rated": "23 Dec 2026 05:03 UTC"
 }
