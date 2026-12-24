@@ -1,6 +1,6 @@
 {
- "generated": "23 Dec 2026 05:03 UTC",
- "count": 18,
+ "generated": "24 Dec 2026 05:03 UTC",
+ "count": 17,
  "items": [
   {
    "id": "ab1c932d2de",
@@ -159,7 +159,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -253,6 +253,202 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
+   "id": "a60c34a0729",
+   "title": "Editorial Partnerships Lead",
+   "company": "Nebius",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "cac",
+     "enterprise",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-24",
+   "firstSeen": "2026-12-24",
+   "url": "https://himalayas.app/companies/nebius/jobs/editorial-partnerships-lead?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a8f6d2a9f88",
+   "title": "Senior Program & Partnerships Manager - Autonomous Vehicle",
+   "company": "Lyft",
+   "country": "Germany",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.5,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "impact",
+     "lifecycle",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "url": "https://www.arbeitnow.com/jobs/companies/lyft/senior-program-partnerships-manager-autonomous-vehicle-berlin-hamburg-59804",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "a773a4d0917",
+   "title": "Business Development Manager (m/f/d)",
+   "company": "iwoca",
+   "country": "Germany",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "integration"
+    ]
+   },
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "url": "https://himalayas.app/companies/iwoca/jobs/business-development-manager-m-f-d?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "a91ea0633ff",
+   "title": "Business Development Manager (m/w/d)",
+   "company": "iwoca",
+   "country": "Germany",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "crm"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "integration"
+    ]
+   },
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "url": "https://himalayas.app/companies/iwoca/jobs/business-development-manager-m-w-d?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
    "id": "a163de1d10c",
    "title": "Business Development Manager | Early Career Program",
    "company": "Ericsson AB",
@@ -289,106 +485,6 @@
    "source": "jobtech",
    "flags": [
     "asks up to 2+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a99fabeab71",
-   "title": "Technical SEO Marketing Manager",
-   "company": "ClassPass",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.8,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "seo",
-     "testing"
-    ],
-    "missing": [
-     "api",
-     "attribution",
-     "enterprise"
-    ]
-   },
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/classpass/technical-seo-marketing-manager-united-kingdom-411225",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "ae01f7b3021",
-   "title": "Partner Manager",
-   "company": "Harvey",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "enterprise",
-     "go-to-market",
-     "gtm",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/partner-manager-london-158989",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 5+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -584,56 +680,6 @@
    "mode": "Remote"
   },
   {
-   "id": "a0534b6bbd3",
-   "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
-   "company": "Huzzle",
-   "country": "Netherlands",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 1.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "partnerships",
-     "seo"
-    ],
-    "missing": [
-     "api",
-     "lead generation"
-    ]
-   },
-   "posted": "2026-12-18",
-   "firstSeen": "2026-12-19",
-   "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784",
-   "source": "arbeitnow",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
    "id": "a5513533191",
    "title": "Social Media Manager (Europe)",
    "company": "Elavate",
@@ -664,98 +710,6 @@
    "firstSeen": "2026-12-13",
    "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a3f49a40349",
-   "title": "FIs & Vertical partner manager",
-   "company": "Elavon",
-   "country": "Norway",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": []
-   },
-   "posted": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "url": "https://himalayas.app/companies/elavon/jobs/fis-vertical-partner-manager?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a4a45d50e03",
-   "title": "Partnerships Lead, AI and Platforms",
-   "company": "TensorPass",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.5,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "content and social",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api"
-    ]
-   },
-   "posted": "2026-12-09",
-   "firstSeen": "2026-12-10",
-   "url": "https://himalayas.app/companies/tensorpass/jobs/partnerships-lead-ai-and-platforms?utm_source=api",
-   "source": "himalayas",
    "flags": [],
    "check": {
     "tier": "Looks live",
@@ -812,7 +766,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []

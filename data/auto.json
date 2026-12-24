@@ -1,6 +1,6 @@
 {
- "generated": "23 Dec 2026 05:03 UTC",
- "count": 10,
+ "generated": "24 Dec 2026 05:03 UTC",
+ "count": 13,
  "items": [
   {
    "id": "aaec3e4b7dd",
@@ -206,6 +206,105 @@
    "mode": "Remote"
   },
   {
+   "id": "ad56fb61ec6",
+   "title": "Business Development Manager (Trading Platform Solutions)",
+   "company": "Onhires",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "crm",
+     "negotiation"
+    ],
+    "missing": [
+     "commission"
+    ]
+   },
+   "posted": "2026-12-24",
+   "firstSeen": "2026-12-24",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/onhires/business-development-manager-trading-platform-solutions-london-301232",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a551b4a95f1",
+   "title": "Partnerships Lead (f/m/d)",
+   "company": "Upvest",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.5,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "go-to-market",
+     "gtm",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/upvest/partnerships-lead-london-300743",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "ab92a015b13",
    "title": "Senior Business Development Manager for B1",
    "company": "TalentIn",
@@ -257,10 +356,10 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "af5d3e96b53",
-   "title": "Partnerships Manager, France",
-   "company": "Substack",
-   "country": "France",
+   "id": "abb807d9581",
+   "title": "Senior Partner Alliance Manager",
+   "company": "Sigmacomputing",
+   "country": "United Kingdom",
    "region": "e",
    "tier": "auto",
    "fit": 7.0,
@@ -268,9 +367,9 @@
     "fit": 7.0,
     "conf": "Medium",
     "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.8,
+     "role": 3.5,
+     "level": 0.5,
+     "place": 0.9,
      "pay": 0.5,
      "sector": 1.5,
      "flags": -0.0
@@ -279,13 +378,20 @@
     "have": [
      "analytics",
      "content and social",
+     "crm",
      "partnerships"
     ],
-    "missing": []
+    "missing": [
+     "api",
+     "enterprise",
+     "go-to-market",
+     "gtm",
+     "sql"
+    ]
    },
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-22",
-   "url": "https://www.arbeitnow.fr/jobs/companies/substack/partnerships-manager-france-paris-29870",
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/sigmacomputing/senior-partner-alliance-manager-london-71166",
    "source": "arbeitnow",
    "flags": [],
    "check": {
@@ -297,7 +403,65 @@
     "check": []
    },
    "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
+   "id": "afe73f749dc",
+   "title": "Partnerships Team Lead",
+   "company": "surfshark",
+   "country": "Lithuania",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 0.5,
+     "place": 1.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "business development",
+     "content and social",
+     "crm",
+     "negotiation",
+     "paid media",
+     "partnerships",
+     "seo"
+    ],
+    "missing": [
+     "account management",
+     "api",
+     "impact",
+     "looker",
+     "ltv"
+    ]
+   },
+   "posted": "2026-12-23",
+   "firstSeen": "2026-12-24",
+   "url": "https://jobs.ashbyhq.com/surfshark/40b4fec5-b7fc-43b2-9a8b-7975c5a8a633",
+   "source": "ashby",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "a9a31997e62",
@@ -340,7 +504,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
