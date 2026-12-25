@@ -1733,28 +1733,41 @@
    "url": "https://himalayas.app/companies/replenit/jobs/isv-partnerships-manager-founding-role-3114018180?utm_source=api",
    "read": true,
    "rating": {
-    "fit": 7.5,
+    "fit": 8.5,
     "conf": "High",
     "parts": {
      "role": 3.0,
      "level": 1.0,
      "place": 2.0,
      "pay": 1.0,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "b2b",
+     "business development",
+     "crm",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "enterprise",
+     "go-to-market",
+     "gtm",
+     "impact",
+     "integration"
+    ]
    },
-   "fit": 4.5,
+   "fit": 5.5,
    "below": true,
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": -3.0,
@@ -4319,5 +4332,5 @@
    }
   }
  ],
- "rated": "24 Dec 2026 05:03 UTC"
+ "rated": "25 Dec 2026 05:03 UTC"
 }

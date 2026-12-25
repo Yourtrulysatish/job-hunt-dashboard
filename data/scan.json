@@ -1,7 +1,61 @@
 {
- "generated": "24 Dec 2026 05:03 UTC",
- "count": 17,
+ "generated": "25 Dec 2026 05:03 UTC",
+ "count": 22,
  "items": [
+  {
+   "id": "ae09490cbd3",
+   "title": "Channel Sales Manager",
+   "company": "Globalli",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.8,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "crm",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "attribution",
+     "enterprise",
+     "lifecycle",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-24",
+   "firstSeen": "2026-12-25",
+   "url": "https://himalayas.app/companies/globalli/jobs/channel-sales-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
   {
    "id": "ab1c932d2de",
    "title": "Channel Account Manager - DACH",
@@ -106,6 +160,52 @@
     "check": []
    },
    "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a7019882417",
+   "title": "Marketing Manager",
+   "company": "Hire Hangar",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "High",
+    "parts": {
+     "role": 1.5,
+     "level": 2.0,
+     "place": 2.0,
+     "pay": 1.0,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "paid media",
+     "seo"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-25",
+   "firstSeen": "2026-12-25",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/marketing-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -253,6 +353,154 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
+   "id": "a3dca8312d5",
+   "title": "Paid Media Manager (B2B Lead Generation)",
+   "company": "Work Better Now",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 1.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "crm",
+     "paid media",
+     "testing"
+    ],
+    "missing": [
+     "attribution",
+     "go-to-market",
+     "impact",
+     "lead generation",
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-25",
+   "firstSeen": "2026-12-25",
+   "url": "https://himalayas.app/companies/work-better-now/jobs/paid-media-manager-b2b-lead-generation?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "aea794c689d",
+   "title": "Creator Community Manager",
+   "company": "Centro.team",
+   "country": "Romania",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "content and social"
+    ],
+    "missing": [
+     "impact",
+     "ltv",
+     "retention"
+    ]
+   },
+   "posted": "2026-12-25",
+   "firstSeen": "2026-12-25",
+   "url": "https://himalayas.app/companies/centro-team/jobs/creator-community-manager?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "abd27816719",
+   "title": "Account Relationship Manager - Strategic Network Partnership (North England and Scotland)",
+   "company": "Flagstone",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "content and social",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-24",
+   "firstSeen": "2026-12-25",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/flagstone/account-relationship-manager-strategic-network-partnership-north-england-and-scotland-edinburgh-378911",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
    "id": "a60c34a0729",
    "title": "Editorial Partnerships Lead",
    "company": "Nebius",
@@ -395,7 +643,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
   },
@@ -444,7 +692,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Hybrid or office"
   },
@@ -494,7 +742,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -535,7 +783,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
