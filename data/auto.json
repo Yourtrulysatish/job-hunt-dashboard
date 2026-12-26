@@ -1,5 +1,5 @@
 {
- "generated": "25 Dec 2026 05:03 UTC",
+ "generated": "26 Dec 2026 05:03 UTC",
  "count": 12,
  "items": [
   {
@@ -206,6 +206,54 @@
    "mode": "Remote"
   },
   {
+   "id": "a5a6f2b047c",
+   "title": "Channel Partnerships Manager – Healthcare SaaS",
+   "company": "Treatspace, Inc.",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "partnerships"
+    ],
+    "missing": [
+     "go-to-market",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-25",
+   "firstSeen": "2026-12-26",
+   "url": "https://himalayas.app/companies/treatspace/jobs/channel-partnerships-manager-healthcare-saas-7255793587?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "ab9317f0aa5",
    "title": "Program Manager, Affiliate Ecosystem Support (Contract)",
    "company": "Wikimedia Foundation",
@@ -251,54 +299,6 @@
    "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "ad56fb61ec6",
-   "title": "Business Development Manager (Trading Platform Solutions)",
-   "company": "Onhires",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation"
-    ],
-    "missing": [
-     "commission"
-    ]
-   },
-   "posted": "2026-12-24",
-   "firstSeen": "2026-12-24",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/onhires/business-development-manager-trading-platform-solutions-london-301232",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "ab92a015b13",
@@ -404,7 +404,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -593,7 +593,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
