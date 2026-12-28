@@ -1,6 +1,6 @@
 {
- "generated": "27 Dec 2026 05:03 UTC",
- "count": 14,
+ "generated": "28 Dec 2026 05:04 UTC",
+ "count": 15,
  "items": [
   {
    "id": "aaec3e4b7dd",
@@ -298,7 +298,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -398,6 +398,55 @@
     "check": []
    },
    "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "a51e4774574",
+   "title": "(Senior) Partnership Manager - UK (f/m/d)",
+   "company": "Moss",
+   "country": "United Kingdom",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.5,
+     "level": 0.5,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "business development",
+     "negotiation",
+     "partnerships"
+    ],
+    "missing": [
+     "api",
+     "impact",
+     "lead generation",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/moss/senior-partnership-manager-uk-london-199671",
+   "source": "arbeitnow",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -643,7 +692,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
