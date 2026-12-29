@@ -1,7 +1,60 @@
 {
- "generated": "28 Dec 2026 05:04 UTC",
- "count": 21,
+ "generated": "29 Dec 2026 05:04 UTC",
+ "count": 22,
  "items": [
+  {
+   "id": "a7eb5bd0999",
+   "title": "Business Development Lead",
+   "company": "Humanity Protocol",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "negotiation",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "enterprise",
+     "impact",
+     "integration"
+    ]
+   },
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "url": "https://himalayas.app/companies/humanity-protocol/jobs/business-development-lead?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 4+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
   {
    "id": "ae09490cbd3",
    "title": "Channel Sales Manager",
@@ -104,6 +157,59 @@
     "check": []
    },
    "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "acd1b98e1f1",
+   "title": "Channel Sales Manager Europe",
+   "company": "Equixly",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.3,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "business development",
+     "content and social",
+     "crm",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "api",
+     "impact"
+    ]
+   },
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "url": "https://himalayas.app/companies/equixly/jobs/channel-sales-manager-europe?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -212,7 +318,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -412,6 +518,53 @@
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
   },
   {
+   "id": "a37fc3577fd",
+   "title": "Marketing Partner – Facebook & Google Ads",
+   "company": "SerpNames.com",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "paid media",
+     "seo",
+     "testing"
+    ],
+    "missing": [
+     "tracking"
+    ]
+   },
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "url": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "source": "wwr",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "aec22761318",
    "title": "Data Center Long-Term Capacity Partnerships",
    "company": "Mistral.ai",
@@ -445,56 +598,6 @@
    "source": "arbeitnow",
    "flags": [
     "relocation/visa mentioned"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a47d66a847f",
-   "title": "Manager, Business Development",
-   "company": "Encord",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "crm"
-    ],
-    "missing": [
-     "api",
-     "commission",
-     "enterprise",
-     "impact"
-    ]
-   },
-   "posted": "2026-12-25",
-   "firstSeen": "2026-12-26",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/encord/manager-business-development-london-357764",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 4+ years"
    ],
    "check": {
     "tier": "Looks live",
@@ -785,54 +888,6 @@
     "tier": "Looks live",
     "good": [
      "posted in the last two weeks"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a89ff4b681f",
-   "title": "Channel Sales Manager, Western Europe",
-   "company": "Reflectiz",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.3,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "testing"
-    ],
-    "missing": [
-     "enterprise",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-20",
-   "firstSeen": "2026-12-21",
-   "url": "https://himalayas.app/companies/reflectiz/jobs/channel-sales-manager-western-europe?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
     ],
     "check": []
    },

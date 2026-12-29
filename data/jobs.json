@@ -1594,28 +1594,38 @@
    "url": "https://himalayas.app/companies/tangem-ag/jobs/regional-growth-manager?utm_source=api",
    "read": true,
    "rating": {
-    "fit": 7.0,
+    "fit": 8.0,
     "conf": "Medium",
     "parts": {
      "role": 2.0,
      "level": 2.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "analytics",
+     "business development",
+     "content and social",
+     "partnerships",
+     "web3"
+    ],
+    "missing": [
+     "api",
+     "go-to-market"
+    ]
    },
-   "fit": 7.0,
+   "fit": 8.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    }
   },
@@ -4175,11 +4185,13 @@
    "fit": 7.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
+    "tier": "Check first",
     "good": [
      "detailed description"
     ],
-    "check": []
+    "check": [
+     "older than three weeks"
+    ]
    },
    "fitAdjust": 1.0,
    "adjustWhy": "The formula read the company's 6 years in business as a years requirement; the posting asks for only 1 year as an affiliate manager, and the role is fully remote from anywhere."
@@ -4322,10 +4334,11 @@
     "tier": "Check first",
     "good": [],
     "check": [
+     "older than three weeks",
      "text not read"
     ]
    }
   }
  ],
- "rated": "28 Dec 2026 05:04 UTC"
+ "rated": "29 Dec 2026 05:04 UTC"
 }

@@ -1,6 +1,6 @@
 {
- "generated": "28 Dec 2026 05:04 UTC",
- "count": 15,
+ "generated": "29 Dec 2026 05:04 UTC",
+ "count": 16,
  "items": [
   {
    "id": "aaec3e4b7dd",
@@ -205,6 +205,58 @@
    "mode": "Remote"
   },
   {
+   "id": "a18f5b1adc3",
+   "title": "Alliances Manager Europe",
+   "company": "Equixly",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "crm",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "api",
+     "go-to-market",
+     "impact"
+    ]
+   },
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "url": "https://himalayas.app/companies/equixly/jobs/alliances-manager-europe?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "ac9f763d02c",
    "title": "Graduate Partnership Executive",
    "company": "Fosphamarketing",
@@ -251,8 +303,60 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "aac1f0ac7b3",
+   "title": "(Senior) Growth & Partnerships Associate",
+   "company": "Bantro",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.5,
+   "rating": {
+    "fit": 7.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "business development",
+     "content and social",
+     "crm",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "impact",
+     "retention"
+    ]
+   },
+   "posted": "2026-12-28",
+   "firstSeen": "2026-12-29",
+   "url": "https://himalayas.app/companies/bantro/jobs/senior-growth-partnerships-associate?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "a5a6f2b047c",
@@ -350,57 +454,6 @@
    "mode": "Remote"
   },
   {
-   "id": "ab92a015b13",
-   "title": "Senior Business Development Manager for B1",
-   "company": "TalentIn",
-   "country": "Latvia",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.5,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "business development",
-     "content and social",
-     "crm",
-     "negotiation"
-    ],
-    "missing": [
-     "commission",
-     "go-to-market",
-     "integration"
-    ]
-   },
-   "posted": "2026-12-06",
-   "firstSeen": "2026-12-07",
-   "url": "https://himalayas.app/companies/talentin/jobs/senior-business-development-manager-for-b1?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
    "id": "a51e4774574",
    "title": "(Senior) Partnership Manager - UK (f/m/d)",
    "company": "Moss",
@@ -496,7 +549,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -640,7 +693,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
