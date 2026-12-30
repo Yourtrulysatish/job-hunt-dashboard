@@ -1460,21 +1460,37 @@
      "level": 2.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 0.7,
+     "sector": 1.5,
      "flags": -0.0
     },
     "notes": [],
-    "have": [],
-    "missing": []
+    "have": [
+     "affiliate",
+     "analytics",
+     "b2b",
+     "content and social",
+     "negotiation",
+     "paid media",
+     "web3"
+    ],
+    "missing": [
+     "api",
+     "attribution",
+     "cac",
+     "ltv",
+     "sql",
+     "tracking"
+    ]
    },
    "fit": 7.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [],
+    "good": [
+     "detailed description"
+    ],
     "check": [
-     "older than three weeks",
-     "text not read"
+     "older than three weeks"
     ]
    },
    "fitAdjust": -1.0,
@@ -1594,38 +1610,28 @@
    "url": "https://himalayas.app/companies/tangem-ag/jobs/regional-growth-manager?utm_source=api",
    "read": true,
    "rating": {
-    "fit": 8.0,
+    "fit": 7.0,
     "conf": "Medium",
     "parts": {
      "role": 2.0,
      "level": 2.0,
      "place": 2.0,
      "pay": 0.5,
-     "sector": 1.5,
+     "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "analytics",
-     "business development",
-     "content and social",
-     "partnerships",
-     "web3"
-    ],
-    "missing": [
-     "api",
-     "go-to-market"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 8.0,
+   "fit": 7.0,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    }
   },
@@ -4106,34 +4112,18 @@
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "b2b",
-     "business development",
-     "crm",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "attribution",
-     "commission",
-     "impact",
-     "integration",
-     "revenue share",
-     "stakeholder",
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
    "fit": 7.5,
    "below": false,
    "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
+    "tier": "Check first",
+    "good": [],
+    "check": [
+     "older than three weeks",
+     "text not read"
+    ]
    },
    "fitAdjust": 1.0,
    "adjustWhy": "Croatia is explicitly allowed for this remote role and at target pay is EUR 54K to 66K, so the formula undervalues place and pay; the senior label is about evidence, not years."
@@ -4158,39 +4148,28 @@
    "source": "Himalayas",
    "read": true,
    "rating": {
-    "fit": 6.5,
+    "fit": 7.5,
     "conf": "Medium",
     "parts": {
      "role": 3.5,
-     "level": 0.0,
+     "level": 1.0,
      "place": 2.0,
      "pay": 0.5,
      "sector": 0.7,
      "flags": -0.0
     },
     "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "content and social",
-     "crm",
-     "negotiation",
-     "partnerships",
-     "seo"
-    ],
-    "missing": [
-     "tracking"
-    ]
+    "have": [],
+    "missing": []
    },
-   "fit": 7.5,
+   "fit": 8.5,
    "below": false,
    "check": {
     "tier": "Check first",
-    "good": [
-     "detailed description"
-    ],
+    "good": [],
     "check": [
-     "older than three weeks"
+     "older than three weeks",
+     "text not read"
     ]
    },
    "fitAdjust": 1.0,
@@ -4340,5 +4319,5 @@
    }
   }
  ],
- "rated": "29 Dec 2026 05:04 UTC"
+ "rated": "30 Dec 2026 05:03 UTC"
 }

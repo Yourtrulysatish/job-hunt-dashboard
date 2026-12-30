@@ -1,6 +1,6 @@
 {
- "generated": "29 Dec 2026 05:04 UTC",
- "count": 22,
+ "generated": "30 Dec 2026 05:03 UTC",
+ "count": 19,
  "items": [
   {
    "id": "a7eb5bd0999",
@@ -260,60 +260,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a8cbbbf78ad",
-   "title": "Technical Account Manager - Partners",
-   "company": "BioCatch",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.0,
-     "level": 2.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "api",
-     "enterprise",
-     "impact",
-     "integration",
-     "lifecycle",
-     "sql",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-26",
-   "firstSeen": "2026-12-27",
-   "url": "https://himalayas.app/companies/biocatch/jobs/technical-account-manager-partners?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -611,54 +557,6 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "abdd3f3e88d",
-   "title": "Editorial Partnerships Lead",
-   "company": "Nebius",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.5,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "partnerships"
-    ],
-    "missing": [
-     "cac",
-     "enterprise",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-25",
-   "firstSeen": "2026-12-26",
-   "url": "https://jobicy.com/jobs/171576-editorial-partnerships-lead",
-   "source": "jobicy",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
    "id": "adcafcc81ac",
    "title": "Creator Community Manager",
    "company": "Centro.team",
@@ -707,6 +605,54 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
+   "id": "a60c34a0729",
+   "title": "Editorial Partnerships Lead",
+   "company": "Nebius",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 0.5,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "partnerships"
+    ],
+    "missing": [
+     "cac",
+     "enterprise",
+     "impact",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-24",
+   "firstSeen": "2026-12-24",
+   "url": "https://himalayas.app/companies/nebius/jobs/editorial-partnerships-lead?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "a773a4d0917",
    "title": "Business Development Manager (m/f/d)",
    "company": "iwoca",
@@ -741,55 +687,6 @@
    "posted": "2026-12-23",
    "firstSeen": "2026-12-24",
    "url": "https://himalayas.app/companies/iwoca/jobs/business-development-manager-m-f-d?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
-   "id": "a91ea0633ff",
-   "title": "Business Development Manager (m/w/d)",
-   "company": "iwoca",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm"
-    ],
-    "missing": [
-     "account management",
-     "api",
-     "integration"
-    ]
-   },
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "url": "https://himalayas.app/companies/iwoca/jobs/business-development-manager-m-w-d?utm_source=api",
    "source": "himalayas",
    "flags": [],
    "check": {
@@ -847,47 +744,6 @@
     "good": [
      "posted in the last two weeks",
      "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "adde3b4d98b",
-   "title": "Strategic Sales and Partnerships – Hospitality, Wellness & Music",
-   "company": "Beyond Spirit Productions AB",
-   "country": "Sweden",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "partnerships"
-    ],
-    "missing": []
-   },
-   "posted": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31887702",
-   "source": "jobtech",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks"
     ],
     "check": []
    },

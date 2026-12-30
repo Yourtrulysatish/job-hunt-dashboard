@@ -1,5 +1,5 @@
 {
- "generated": "29 Dec 2026 05:04 UTC",
+ "generated": "30 Dec 2026 05:03 UTC",
  "count": 16,
  "items": [
   {
@@ -257,108 +257,6 @@
    "mode": "Remote"
   },
   {
-   "id": "ac9f763d02c",
-   "title": "Graduate Partnership Executive",
-   "company": "Fosphamarketing",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 8.0,
-   "rating": {
-    "fit": 8.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social",
-     "crm",
-     "partnerships"
-    ],
-    "missing": [
-     "enterprise",
-     "impact",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-26",
-   "firstSeen": "2026-12-27",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/graduate-partnership-executive-london-248173",
-   "source": "arbeitnow",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "aac1f0ac7b3",
-   "title": "(Senior) Growth & Partnerships Associate",
-   "company": "Bantro",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 0.5,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "business development",
-     "content and social",
-     "crm",
-     "partnerships",
-     "testing"
-    ],
-    "missing": [
-     "impact",
-     "retention"
-    ]
-   },
-   "posted": "2026-12-28",
-   "firstSeen": "2026-12-29",
-   "url": "https://himalayas.app/companies/bantro/jobs/senior-growth-partnerships-associate?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": true,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
    "id": "a5a6f2b047c",
    "title": "Channel Partnerships Manager – Healthcare SaaS",
    "company": "Treatspace, Inc.",
@@ -454,6 +352,97 @@
    "mode": "Remote"
   },
   {
+   "id": "a2a1f89cd06",
+   "title": "International Partner Manager",
+   "company": "OpiFlex Solutions AB",
+   "country": "Sweden",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [],
+    "missing": [
+     "commission"
+    ]
+   },
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-30",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31909740",
+   "source": "jobtech",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
+   "id": "afdfaf056e0",
+   "title": "Regional Partner Manager, EMEA",
+   "company": "Semgrep",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "negotiation",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "api",
+     "go-to-market"
+    ]
+   },
+   "posted": "2026-12-29",
+   "firstSeen": "2026-12-30",
+   "url": "https://jobicy.com/jobs/173179-regional-partner-manager-emea",
+   "source": "jobicy",
+   "flags": [
+    "asks up to 5+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
    "id": "a51e4774574",
    "title": "(Senior) Partnership Manager - UK (f/m/d)",
    "company": "Moss",
@@ -499,7 +488,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
