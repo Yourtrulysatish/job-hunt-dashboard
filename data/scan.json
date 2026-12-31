@@ -1,6 +1,6 @@
 {
- "generated": "30 Dec 2026 05:03 UTC",
- "count": 19,
+ "generated": "31 Dec 2026 05:03 UTC",
+ "count": 17,
  "items": [
   {
    "id": "a7eb5bd0999",
@@ -51,7 +51,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -151,7 +151,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -209,7 +208,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -506,7 +505,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -651,55 +650,6 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "a773a4d0917",
-   "title": "Business Development Manager (m/f/d)",
-   "company": "iwoca",
-   "country": "Germany",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "business development",
-     "crm"
-    ],
-    "missing": [
-     "account management",
-     "api",
-     "integration"
-    ]
-   },
-   "posted": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "url": "https://himalayas.app/companies/iwoca/jobs/business-development-manager-m-f-d?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   },
   {
    "id": "a163de1d10c",
@@ -875,57 +825,6 @@
    "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "source": "wwr",
    "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a9913871338",
-   "title": "Marketing Manager - Remote - Full Time",
-   "company": "CVEDIA",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.5,
-     "level": 2.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "b2b",
-     "content and social",
-     "crm",
-     "seo"
-    ],
-    "missing": [
-     "email marketing",
-     "impact",
-     "integration"
-    ]
-   },
-   "posted": "2026-12-08",
-   "firstSeen": "2026-12-09",
-   "url": "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "source": "wwr",
-   "flags": [
-    "asks up to 4+ years"
-   ],
    "check": {
     "tier": "Looks live",
     "good": [
