@@ -1,6 +1,6 @@
 {
- "generated": "31 Dec 2026 05:03 UTC",
- "count": 17,
+ "generated": "01 Jan 2027 05:04 UTC",
+ "count": 13,
  "items": [
   {
    "id": "a7eb5bd0999",
@@ -268,58 +268,6 @@
    "mode": "Remote"
   },
   {
-   "id": "a231314eef0",
-   "title": "Senior User Acquisition Manager",
-   "company": "Clera",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "High",
-    "parts": {
-     "role": 2.0,
-     "level": 1.5,
-     "place": 2.0,
-     "pay": 1.0,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "paid media",
-     "testing"
-    ],
-    "missing": [
-     "attribution",
-     "cac",
-     "ltv",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-26",
-   "firstSeen": "2026-12-26",
-   "url": "https://himalayas.app/companies/clera/jobs/senior-user-acquisition-manager-2608505786?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 4+ years",
-    "relocation/visa mentioned"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
    "id": "adee44fcc9e",
    "title": "Strategic Program Manager, Partnerships & GTM",
    "company": "adyen",
@@ -373,57 +321,6 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
-   "id": "a3eb9aedf35",
-   "title": "Customer Lifecycle Manager",
-   "company": "omnisend",
-   "country": "Lithuania",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.0,
-     "level": 2.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "content and social",
-     "crm",
-     "testing"
-    ],
-    "missing": [
-     "impact",
-     "lifecycle",
-     "retention"
-    ]
-   },
-   "posted": "2026-12-17",
-   "firstSeen": "2026-12-18",
-   "url": "https://jobs.lever.co/omnisend/9d957041-42ee-41fa-acfc-ca5dfb063ac7",
-   "source": "lever",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
-  },
-  {
    "id": "a277ae76fed",
    "title": "Partner Manager, eCommerce & Payment",
    "company": "Stø AS",
@@ -461,6 +358,51 @@
    },
    "new": false,
    "why": "Found by the daily scan from a national job board. Open the posting and read it before applying."
+  },
+  {
+   "id": "a5718874f7f",
+   "title": "Business Development Manager, Analytics & Design",
+   "company": "Scandiweb",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.5,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "business development",
+     "negotiation",
+     "testing"
+    ],
+    "missing": []
+   },
+   "posted": "2026-12-31",
+   "firstSeen": "2027-01-01",
+   "url": "https://himalayas.app/companies/scandiweb/jobs/business-development-manager-analytics-design?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
   },
   {
    "id": "a37fc3577fd",
@@ -508,100 +450,6 @@
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
-  },
-  {
-   "id": "aec22761318",
-   "title": "Data Center Long-Term Capacity Partnerships",
-   "company": "Mistral.ai",
-   "country": "France",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 1.3,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "enterprise"
-    ]
-   },
-   "posted": "2026-12-26",
-   "firstSeen": "2026-12-26",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/data-center-long-term-capacity-partnerships-paris-300279",
-   "source": "arbeitnow",
-   "flags": [
-    "relocation/visa mentioned"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "adcafcc81ac",
-   "title": "Creator Community Manager",
-   "company": "Centro.team",
-   "country": "Spain",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 1.8,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "analytics",
-     "content and social"
-    ],
-    "missing": [
-     "impact",
-     "ltv",
-     "retention"
-    ]
-   },
-   "posted": "2026-12-25",
-   "firstSeen": "2026-12-27",
-   "url": "https://himalayas.app/companies/centro-team/jobs/creator-community-manager-9800518979?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
    "id": "a60c34a0729",
@@ -688,52 +536,6 @@
    "source": "jobtech",
    "flags": [
     "asks up to 2+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "a64c0faaff1",
-   "title": "Business Development & Sales Manager Nordics (m/f/d)",
-   "company": "niederwieser",
-   "country": "Denmark",
-   "region": "e",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 2.0,
-     "place": 0.8,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": []
-   },
-   "posted": "2026-12-20",
-   "firstSeen": "2026-12-20",
-   "url": "https://himalayas.app/companies/niederwieser/jobs/business-development-sales-manager-nordics-m-f-d?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
    ],
    "check": {
     "tier": "Looks live",

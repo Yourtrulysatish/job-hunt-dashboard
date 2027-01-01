@@ -1,6 +1,6 @@
 {
- "generated": "31 Dec 2026 05:03 UTC",
- "count": 14,
+ "generated": "01 Jan 2027 05:04 UTC",
+ "count": 13,
  "items": [
   {
    "id": "aaec3e4b7dd",
@@ -88,59 +88,6 @@
    "posted": "2026-12-16",
    "firstSeen": "2026-12-17",
    "url": "https://himalayas.app/companies/adhoq/jobs/senior-account-manager-affiliate-manager-remote-europe-3h-cet-overlap?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 3+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
-   "id": "a1ebd02cbab",
-   "title": "Senior Account Manager / Affiliate Manager (Dating) | Remote (Europe, ±3h CET ov",
-   "company": "Adhoq",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 8.5,
-   "rating": {
-    "fit": 8.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.5,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "analytics",
-     "business development",
-     "negotiation",
-     "paid media"
-    ],
-    "missing": [
-     "account management",
-     "api",
-     "impact",
-     "tracking"
-    ]
-   },
-   "posted": "2026-12-16",
-   "firstSeen": "2026-12-16",
-   "url": "https://himalayas.app/companies/adhoq/jobs/senior-account-manager-affiliate-manager-dating-remote-europe-3h-cet-ov?utm_source=api",
    "source": "himalayas",
    "flags": [
     "asks up to 3+ years"
@@ -256,54 +203,6 @@
    "mode": "Remote"
   },
   {
-   "id": "a5a6f2b047c",
-   "title": "Channel Partnerships Manager – Healthcare SaaS",
-   "company": "Treatspace, Inc.",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 7.5,
-   "rating": {
-    "fit": 7.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.5,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "b2b",
-     "business development",
-     "partnerships"
-    ],
-    "missing": [
-     "go-to-market",
-     "impact",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-25",
-   "firstSeen": "2026-12-26",
-   "url": "https://himalayas.app/companies/treatspace/jobs/channel-partnerships-manager-healthcare-saas-7255793587?utm_source=api",
-   "source": "himalayas",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
-  },
-  {
    "id": "ab9317f0aa5",
    "title": "Program Manager, Affiliate Ecosystem Support (Contract)",
    "company": "Wikimedia Foundation",
@@ -351,6 +250,56 @@
    "mode": "Remote"
   },
   {
+   "id": "a483a3e5298",
+   "title": "Strategic Partner Manager",
+   "company": "Prior Labs",
+   "country": "Germany",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 0.7,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "b2b",
+     "crm",
+     "partnerships"
+    ],
+    "missing": [
+     "enterprise",
+     "go-to-market",
+     "stakeholder"
+    ]
+   },
+   "posted": "2026-12-31",
+   "firstSeen": "2027-01-01",
+   "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/strategic-partner-manager-berlin-157252",
+   "source": "arbeitnow",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "a2a1f89cd06",
    "title": "International Partner Manager",
    "company": "OpiFlex Solutions AB",
@@ -388,7 +337,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
@@ -437,7 +386,7 @@
     ],
     "check": []
    },
-   "new": true,
+   "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
