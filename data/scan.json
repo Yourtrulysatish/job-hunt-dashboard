@@ -1,6 +1,6 @@
 {
- "generated": "01 Jan 2027 05:04 UTC",
- "count": 13,
+ "generated": "02 Jan 2027 05:03 UTC",
+ "count": 14,
  "items": [
   {
    "id": "a7eb5bd0999",
@@ -321,6 +321,56 @@
    "why": "Found by the daily scan. Open the posting and read it before applying."
   },
   {
+   "id": "a3eb9aedf35",
+   "title": "Customer Lifecycle Manager",
+   "company": "omnisend",
+   "country": "Lithuania",
+   "region": "e",
+   "tier": "auto",
+   "fit": 7.0,
+   "rating": {
+    "fit": 7.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 2.0,
+     "level": 2.0,
+     "place": 0.9,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "b2b",
+     "content and social",
+     "crm",
+     "testing"
+    ],
+    "missing": [
+     "impact",
+     "lifecycle",
+     "retention"
+    ]
+   },
+   "posted": "2026-12-17",
+   "firstSeen": "2026-12-18",
+   "url": "https://jobs.lever.co/omnisend/9d957041-42ee-41fa-acfc-ca5dfb063ac7",
+   "source": "lever",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Hybrid or office"
+  },
+  {
    "id": "a277ae76fed",
    "title": "Partner Manager, eCommerce & Payment",
    "company": "Stø AS",
@@ -452,6 +502,54 @@
    "mode": "Remote"
   },
   {
+   "id": "adcafcc81ac",
+   "title": "Creator Community Manager",
+   "company": "Centro.team",
+   "country": "Spain",
+   "region": "e",
+   "tier": "auto",
+   "fit": 6.5,
+   "rating": {
+    "fit": 6.5,
+    "conf": "Medium",
+    "parts": {
+     "role": 1.8,
+     "level": 2.0,
+     "place": 0.8,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "analytics",
+     "content and social"
+    ],
+    "missing": [
+     "impact",
+     "ltv",
+     "retention"
+    ]
+   },
+   "posted": "2026-12-25",
+   "firstSeen": "2026-12-27",
+   "url": "https://himalayas.app/companies/centro-team/jobs/creator-community-manager-9800518979?utm_source=api",
+   "source": "himalayas",
+   "flags": [
+    "asks up to 3+ years"
+   ],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying."
+  },
+  {
    "id": "a60c34a0729",
    "title": "Editorial Partnerships Lead",
    "company": "Nebius",
@@ -547,53 +645,6 @@
    },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "ab55e533a59",
-   "title": "Business Development Manager - Commercial Roofing",
-   "company": "H.B. Fuller",
-   "country": "Remote",
-   "region": "r",
-   "tier": "auto",
-   "fit": 6.5,
-   "rating": {
-    "fit": 6.5,
-    "conf": "Medium",
-    "parts": {
-     "role": 2.5,
-     "level": 1.0,
-     "place": 2.0,
-     "pay": 0.5,
-     "sector": 0.7,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "business development",
-     "negotiation"
-    ],
-    "missing": [
-     "account management"
-    ]
-   },
-   "posted": "2026-12-19",
-   "firstSeen": "2026-12-19",
-   "url": "https://himalayas.app/companies/h-b-fuller/jobs/business-development-manager-commercial-roofing?utm_source=api",
-   "source": "himalayas",
-   "flags": [
-    "asks up to 5+ years"
-   ],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "posted in the last two weeks",
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Remote"
   },
   {
    "id": "a5513533191",

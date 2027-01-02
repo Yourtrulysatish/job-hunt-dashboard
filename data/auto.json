@@ -1,5 +1,5 @@
 {
- "generated": "01 Jan 2027 05:04 UTC",
+ "generated": "02 Jan 2027 05:03 UTC",
  "count": 13,
  "items": [
   {
@@ -42,7 +42,6 @@
    "check": {
     "tier": "Looks live",
     "good": [
-     "posted in the last two weeks",
      "detailed description"
     ],
     "check": []
@@ -147,6 +146,56 @@
     "check": []
    },
    "new": false,
+   "why": "Found by the daily scan. Open the posting and read it before applying.",
+   "mode": "Remote"
+  },
+  {
+   "id": "a760260372e",
+   "title": "Business Development Manager - Europe",
+   "company": "NEXT.io",
+   "country": "Remote",
+   "region": "r",
+   "tier": "auto",
+   "fit": 8.0,
+   "rating": {
+    "fit": 8.0,
+    "conf": "Medium",
+    "parts": {
+     "role": 3.0,
+     "level": 1.0,
+     "place": 2.0,
+     "pay": 0.5,
+     "sector": 1.5,
+     "flags": -0.0
+    },
+    "notes": [],
+    "have": [
+     "affiliate",
+     "analytics",
+     "business development",
+     "crm",
+     "partnerships",
+     "testing"
+    ],
+    "missing": [
+     "commission",
+     "impact"
+    ]
+   },
+   "posted": "2027-01-01",
+   "firstSeen": "2027-01-02",
+   "url": "https://himalayas.app/companies/next-io/jobs/business-development-manager-europe?utm_source=api",
+   "source": "himalayas",
+   "flags": [],
+   "check": {
+    "tier": "Looks live",
+    "good": [
+     "posted in the last two weeks",
+     "detailed description"
+    ],
+    "check": []
+   },
+   "new": true,
    "why": "Found by the daily scan. Open the posting and read it before applying.",
    "mode": "Remote"
   },
@@ -588,55 +637,6 @@
    },
    "new": false,
    "why": "Found by the daily scan. Open the posting and read it before applying."
-  },
-  {
-   "id": "ae55591ecdb",
-   "title": "Business Development Manager - Payouts",
-   "company": "wise",
-   "country": "United Kingdom",
-   "region": "e",
-   "tier": "auto",
-   "fit": 7.0,
-   "rating": {
-    "fit": 7.0,
-    "conf": "Medium",
-    "parts": {
-     "role": 3.0,
-     "level": 1.0,
-     "place": 0.9,
-     "pay": 0.5,
-     "sector": 1.5,
-     "flags": -0.0
-    },
-    "notes": [],
-    "have": [
-     "affiliate",
-     "b2b",
-     "business development",
-     "negotiation",
-     "partnerships"
-    ],
-    "missing": [
-     "api",
-     "enterprise",
-     "stakeholder"
-    ]
-   },
-   "posted": "2026-12-10",
-   "firstSeen": "2026-12-11",
-   "url": "https://jobs.smartrecruiters.com/wise/744000166451419",
-   "source": "smartrecruiters",
-   "flags": [],
-   "check": {
-    "tier": "Looks live",
-    "good": [
-     "detailed description"
-    ],
-    "check": []
-   },
-   "new": false,
-   "why": "Found by the daily scan. Open the posting and read it before applying.",
-   "mode": "Hybrid or office"
   }
  ]
 }
